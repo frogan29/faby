@@ -16,6 +16,6 @@ def _parse_int_env(name: str, default: int = 0) -> int:
         return default
 
 
-owner_id = _parse_int_env("OWNER_ID", 1133566113)
+owner_id = _parse_int_env("OWNER_ID", 1085091908)
 partner_id = _parse_int_env("PARTNER_ID", 0)
 group_chat_id = _parse_int_env("GROUP_CHAT_ID", 0)

@@ -1,4 +1,5 @@
 import asyncio
+import html
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ContextTypes, Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters
 from data.user import group_chat_id
@@ -93,8 +94,8 @@ async def game_button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE
         if await is_any_game_running(chat_id):  # ⬅️ CEK apakah ada game yang sedang jalan
             running = await get_running_game(chat_id)
             await query.edit_message_text(
-                f"🚫 Kamu masih memainkan game *{running}*. /udahan dulu sebelum mulai game baru.",
-                parse_mode='Markdown'
+                f"🚫 Kamu masih memainkan game <b>{html.escape(str(running))}</b>. /udahan dulu sebelum mulai game baru.",
+                parse_mode="HTML",
             )
             return
 

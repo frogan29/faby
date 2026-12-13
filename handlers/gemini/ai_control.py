@@ -1,4 +1,5 @@
 import asyncio
+import html
 import json
 import os
 import tempfile
@@ -144,10 +145,10 @@ async def _get_status_text() -> str:
     usage = usage_counts.get(model, 0)
 
     return (
-        f"🤖 **Status Faby AI (untuk Game AI):** {status}\n"
-        f"🧠 **Model Utama:** `{model_name}`\n"
-        f"📈 **Usage (Monthly):** `{usage}`\n"
-        f"🛡️ **Fallback:** Multi-key Gemini → Groq → NVIDIA NIM → OpenRouter\n\n"
+        f"🤖 <b>Status Faby AI (untuk Game AI):</b> {status}\n"
+        f"🧠 <b>Model Utama:</b> <code>{html.escape(model_name)}</code>\n"
+        f"📈 <b>Usage (Monthly):</b> <code>{usage}</code>\n"
+        f"🛡️ <b>Fallback:</b> Multi-key Gemini → Groq → NVIDIA NIM → OpenRouter\n\n"
         f"Silakan atur di bawah:"
     )
 
@@ -164,7 +165,7 @@ async def ai_control_command(update: Update, context: ContextTypes.DEFAULT_TYPE)
     await update.message.reply_text(
         text,
         reply_markup=reply_markup,
-        parse_mode="Markdown",
+        parse_mode="HTML",
     )
 
 
@@ -197,7 +198,7 @@ async def ai_control_callback(update: Update, context: ContextTypes.DEFAULT_TYPE
         await query.edit_message_text(
             text,
             reply_markup=reply_markup,
-            parse_mode="Markdown",
+            parse_mode="HTML",
         )
     except Exception:
         pass

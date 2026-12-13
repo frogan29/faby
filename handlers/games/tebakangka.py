@@ -1,3 +1,4 @@
+import html
 import random
 import logging
 from telegram import Update
@@ -32,11 +33,11 @@ async def start_game(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update_chat_game_state(chat_id, GAME_NAME, game_data)
 
     await update.callback_query.edit_message_text(
-        f"🎮 *Game Tebak Angka dimulai!*\n"
+        f"🎮 <b>Game Tebak Angka dimulai!</b>\n"
         f"Ada {game_data['max_rounds']} ronde. Tebak angka dari 1-{get_max_range(1)}!\n"
         f"Skor dihitung berdasarkan siapa yang berhasil menebak lebih banyak dalam 5 ronde.\n\n"
         f"Silakan mulai menebak dengan kirim angka.",
-        parse_mode="Markdown"
+        parse_mode="HTML"
     )
 
 async def process_guess(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -83,14 +84,14 @@ async def process_guess(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 max_score = sorted_scores[0][1]
                 winners = [uid for uid, score in sorted_scores if score == max_score]
 
-                result_text = "🏁 *Game selesai!* Skor akhir:\n"
+                result_text = "🏁 <b>Game selesai!</b> Skor akhir:\n"
                 for uid, score in sorted_scores:
                     name = await context.bot.get_chat_member(chat_id, int(uid))
-                    result_text += f"- {name.user.first_name}: {score}\n"
+                    result_text += f"- {html.escape(name.user.first_name)}: {score}\n"
 
                 if len(winners) == 1:
                     winner_name = await context.bot.get_chat_member(chat_id, int(winners[0]))
-                    result_text += f"\n🥇 *Pemenang:* {winner_name.user.first_name}!"
+                    result_text += f"\n🥇 <b>Pemenang:</b> {html.escape(winner_name.user.first_name)}!"
 
                     # ── Global Leaderboard Credit ──
                     is_practice = len(game.get("participants", [])) <= 1
@@ -98,15 +99,15 @@ async def process_guess(update: Update, context: ContextTypes.DEFAULT_TYPE):
                         from data.leaderboard import award_win
                         await award_win(winners[0])
                 else:
-                    result_text += "\n🤝 *Hasil seri!*"
+                    result_text += "\n🤝 <b>Hasil seri!</b>"
 
                 # Practice mode label
                 is_practice = len(game.get("participants", [])) <= 1
                 if is_practice:
-                    result_text += "\n\n🏷️ _Mode Latihan — tidak dihitung ke Leaderboard._"
+                    result_text += "\n\n🏷️ <i>Mode Latihan — tidak dihitung ke Leaderboard.</i>"
 
             from handlers.games_menu import get_post_game_keyboard
-            await message.reply_text(result_text, parse_mode="Markdown", reply_markup=get_post_game_keyboard("tebakangka"))
+            await message.reply_text(result_text, parse_mode="HTML", reply_markup=get_post_game_keyboard("tebakangka"))
             await clear_chat_game_state(chat_id, GAME_NAME)
             return
         else:
@@ -152,9 +153,9 @@ async def show_scores(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.effective_message.reply_text("📊 Belum ada yang berhasil menebak dengan benar.")
         return
 
-    text = f"📊 *Skor saat ini (Ronde {game['round']} dari {game['max_rounds']}):*\n"
+    text = f"📊 <b>Skor saat ini (Ronde {game['round']} dari {game['max_rounds']}):</b>\n"
     for uid, score in scores.items():
         member = await context.bot.get_chat_member(chat_id, int(uid))
-        text += f"- {member.user.first_name}: {score}\n"
+        text += f"- {html.escape(member.user.first_name)}: {score}\n"
 
-    await update.effective_message.reply_text(text, parse_mode="Markdown")
+    await update.effective_message.reply_text(text, parse_mode="HTML")

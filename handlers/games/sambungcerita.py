@@ -221,8 +221,8 @@ async def claim_secret_word(update: Update, context: ContextTypes.DEFAULT_TYPE):
     try:
         await context.bot.send_message(
             chat_id=user_id,
-            text=f"Kata Rahasia kamu: *{word}*. Selipkan di ceritamu secara natural!",
-            parse_mode='Markdown'
+            text=f"Kata Rahasia kamu: <b>{html.escape(word)}</b>. Selipkan di ceritamu secara natural!",
+            parse_mode="HTML",
         )
     except Exception as e:
         await query.answer("Gagal mengirim DM! Pastikan kamu sudah chat bot ini secara personal.", show_alert=True)

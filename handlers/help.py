@@ -1,9 +1,8 @@
-from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
-from telegram.ext import ContextTypes
-from telegram.helpers import escape_markdown
 import json
 from pathlib import Path
+from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.error import BadRequest
+from telegram.ext import ContextTypes
 from data.game_state import get_chat_game_state
 
 _GAME_HELP_MAP = {
@@ -36,8 +35,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     detected_key = await _detect_active_context(chat_id)
     if detected_key:
         text = get_help_text(detected_key)
-        escaped_text = escape_markdown(text, version=2)
-        await update.message.reply_text(escaped_text, parse_mode="MarkdownV2")
+        await update.message.reply_text(text, parse_mode="HTML")
         return
 
     keyboard = [
@@ -67,9 +65,8 @@ async def help_button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE
     data = query.data
     if data.startswith("help_"):
         text = get_help_text(data)
-        escaped_text = escape_markdown(text, version=2)
         try:
-            await query.edit_message_text(escaped_text, parse_mode="MarkdownV2")
+            await query.edit_message_text(text, parse_mode="HTML")
         except BadRequest as e:
             if "Message is not modified" not in str(e):
                 raise

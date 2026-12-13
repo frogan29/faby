@@ -1,8 +1,8 @@
+import html
 import random
 import re
 from telegram import Update
 from telegram.ext import ContextTypes
-from telegram.helpers import escape_markdown
 from data.game_state import get_chat_game_state, update_chat_game_state, clear_chat_game_state
 from data import speedtyping_data
 
@@ -26,7 +26,7 @@ async def start_game(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "answered": False,
     }
     await update_chat_game_state(chat_id, GAME_NAME, new_state)
-    await update.callback_query.edit_message_text("🎮 *Speed Typing Duel* segera dimulai...\nPersiapkan jarimu!", parse_mode="Markdown")
+    await update.callback_query.edit_message_text("🎮 <b>Speed Typing Duel</b> segera dimulai...\nPersiapkan jarimu!", parse_mode="HTML")
     await send_next_phrase(chat_id, context)
 
 async def send_next_phrase(chat_id: int, context: ContextTypes.DEFAULT_TYPE):
@@ -131,7 +131,7 @@ async def show_scores(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.effective_message.reply_text("Belum ada game Speed Typing Duel yang berjalan.")
         return
 
-    await update.effective_message.reply_text(format_scores(state.get("scores", {})), parse_mode="Markdown")
+    await update.effective_message.reply_text(format_scores(state.get("scores", {})), parse_mode="HTML")
 
 async def end_game(update: Update, context: ContextTypes.DEFAULT_TYPE, final=False):
     await _end_game(update.effective_chat.id, context, final)
@@ -155,7 +155,7 @@ async def _end_game(chat_id: int, context: ContextTypes.DEFAULT_TYPE, final=Fals
     post_game_kb = get_post_game_keyboard("speedtyping")
 
     if final:
-        message = "\n\n🏁 *Game selesai!*\n"
+        message = "\n\n🏁 <b>Game selesai!</b>\n"
         message += format_scores(scores)
 
         # ── Global Leaderboard Credit ──
@@ -170,9 +170,9 @@ async def _end_game(chat_id: int, context: ContextTypes.DEFAULT_TYPE, final=Fals
                 await award_win(winners[0])
 
             if is_practice:
-                message += "\n🏷️ _Mode Latihan — tidak dihitung ke Leaderboard._"
+                message += "\n🏷️ <i>Mode Latihan — tidak dihitung ke Leaderboard.</i>"
 
-        await context.bot.send_message(chat_id=chat_id, text=message, parse_mode="Markdown", reply_markup=post_game_kb)
+        await context.bot.send_message(chat_id=chat_id, text=message, parse_mode="HTML", reply_markup=post_game_kb)
     else:
         await context.bot.send_message(chat_id=chat_id, text="Game Speed Typing Duel dihentikan.", reply_markup=post_game_kb)
 
@@ -181,7 +181,7 @@ def format_scores(scores: dict) -> str:
         return "Belum ada yang menjawab dengan benar."
 
     sorted_scores = sorted(scores.items(), key=lambda x: x[1]["score"], reverse=True)
-    lines = ["🏆 *Skor Akhir* 🏆"]
+    lines = ["🏆 <b>Skor Akhir</b> 🏆"]
     for i, (user_id, data) in enumerate(sorted_scores, start=1):
-        lines.append(f"{i}. {data['name']}: {data['score']} poin")
+        lines.append(f"{i}. {html.escape(str(data['name']))}: {data['score']} poin")
     return "\n".join(lines)

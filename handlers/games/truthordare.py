@@ -1,6 +1,8 @@
 import random
+import re
 import os
 import json
+import html
 import asyncio
 from telegram import Update, InlineKeyboardMarkup, InlineKeyboardButton
 from telegram.error import BadRequest
@@ -189,7 +191,13 @@ async def next_turn(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update_chat_game_state(chat_id, GAME_NAME, state)
 
-    await send_reply(update, context, f"🎲 *{item_type}* untuk kamu:\n\n{content}", parse_mode="Markdown")
+    safe_content = re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", html.escape(content))
+    await send_reply(
+        update,
+        context,
+        f"🎲 <b>{item_type}</b> untuk kamu:\n\n{safe_content}",
+        parse_mode="HTML",
+    )
 
 async def send_reply(update: Update, context: ContextTypes.DEFAULT_TYPE, text: str, **kwargs):
     """
