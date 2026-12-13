@@ -2,7 +2,7 @@ import asyncio
 import html
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ContextTypes, Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters
-from data.user import group_chat_id
+from data.user import group_chat_id, owner_id
 from data.game_state import get_chat_game_state, is_any_game_running, get_running_game  # ⬅️ tambahan import
 
 from handlers.games import tebakangka
@@ -35,6 +35,17 @@ GAME_MODULES = {
 
 _game_transition_lock = asyncio.Lock()
 
+def _wrong_chat_text(chat_id: int, user_id: int | None) -> str:
+    base = "⚠️ Command ini hanya bisa digunakan di grup kita yaa 💬"
+    if user_id == owner_id:
+        base += (
+            f"\n\n🔍 <i>Info Owner:</i>\n"
+            f"• Chat ID sini: <code>{chat_id}</code>\n"
+            f"• GROUP_CHAT_ID di .env: <code>{group_chat_id}</code>"
+        )
+    return base
+
+
 async def games_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if group_chat_id == 0:
         await update.message.reply_text(
@@ -43,7 +54,11 @@ async def games_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
         )
         return
     if update.effective_chat.id != group_chat_id:
-        await update.message.reply_text("⚠️ Command ini hanya bisa digunakan di grup kita yaa 💬")
+        uid = update.effective_user.id if update.effective_user else None
+        await update.message.reply_text(
+            _wrong_chat_text(update.effective_chat.id, uid),
+            parse_mode="HTML",
+        )
         return
 
     keyboard = [
@@ -79,7 +94,9 @@ async def game_button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE
         )
         return
     if not chat or chat.id != group_chat_id:
-        await query.edit_message_text("⚠️ Game hanya bisa dimainkan di grup kita yaa 💬")
+        uid = query.from_user.id if query.from_user else None
+        cid = chat.id if chat else 0
+        await query.edit_message_text(_wrong_chat_text(cid, uid), parse_mode="HTML")
         return
 
     chat_id = chat.id
@@ -199,6 +216,7 @@ async def skor_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
     game_key, module = await find_active_game(chat_id)
     if not game_key:
+        await update.effective_message.reply_text("📭 Belum ada game yang sedang berjalan.")
         return
     await module.show_scores(update, context)
 
@@ -206,6 +224,7 @@ async def udahan_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
     game_key, module = await find_active_game(chat_id)
     if not game_key:
+        await update.effective_message.reply_text("📭 Belum ada game yang sedang berjalan.")
         return
     await module.end_game(update, context)
 
@@ -217,7 +236,11 @@ async def leaderboard_command(update: Update, context: ContextTypes.DEFAULT_TYPE
         )
         return
     if update.effective_chat.id != group_chat_id:
-        await update.message.reply_text("⚠️ Command ini hanya bisa digunakan di grup kita yaa 💬")
+        uid = update.effective_user.id if update.effective_user else None
+        await update.message.reply_text(
+            _wrong_chat_text(update.effective_chat.id, uid),
+            parse_mode="HTML",
+        )
         return
     await _display_leaderboard(update.effective_chat.id, context, message=update.effective_message)
 
@@ -266,9 +289,9 @@ def register_game_handlers(app: Application):
     app.add_handler(CallbackQueryHandler(show_games_menu_callback, pattern="^show_games_menu$"))
     app.add_handler(CallbackQueryHandler(game_button_handler, pattern="^game_"))
 
-    # Global commands yang cek game aktif
-    app.add_handler(CommandHandler("skor", skor_command, filters=IsGameRunning()))
-    app.add_handler(CommandHandler("udahan", udahan_command, filters=IsGameRunning()))
+    # Global commands (/skor & /udahan selalu merespon meski belum ada game berjalan)
+    app.add_handler(CommandHandler("skor", skor_command))
+    app.add_handler(CommandHandler("udahan", udahan_command))
 
     # Tambahan untuk sambung cerita DM mechanic
     app.add_handler(CallbackQueryHandler(sambungcerita.claim_secret_word, pattern="^sambung_secret$"))
