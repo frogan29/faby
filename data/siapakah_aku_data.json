@@ -1,0 +1,2077 @@
+[
+  {
+    "id": "sa_001",
+    "pertanyaan": "Aku punya belalai panjang dan telinga lebar. Siapakah aku?",
+    "jawaban": [
+      "gajah",
+      "elephant"
+    ],
+    "clue": "Hewan darat terbesar 🐘"
+  },
+  {
+    "id": "sa_002",
+    "pertanyaan": "Aku suka makan ikan, benci air, dan sering mengeong. Siapakah aku?",
+    "jawaban": [
+      "kucing",
+      "cat",
+      "meng"
+    ],
+    "clue": "Peliharaan berbulu 🐈"
+  },
+  {
+    "id": "sa_003",
+    "pertanyaan": "Aku sahabat manusia, bisa menggonggong dan menjaga rumah. Siapakah aku?",
+    "jawaban": [
+      "anjing",
+      "dog",
+      "gukguk"
+    ],
+    "clue": "Suka tulang 🐕"
+  },
+  {
+    "id": "sa_004",
+    "pertanyaan": "Aku raja hutan, punya surai yang lebat dan auman yang keras. Siapakah aku?",
+    "jawaban": [
+      "singa",
+      "lion"
+    ],
+    "clue": "Keluarga kucing besar 🦁"
+  },
+  {
+    "id": "sa_005",
+    "pertanyaan": "Aku berleher sangat panjang, makan daun di pohon tinggi. Siapakah aku?",
+    "jawaban": [
+      "jerapah",
+      "giraffe"
+    ],
+    "clue": "Kulitnya belang-belang 🦒"
+  },
+  {
+    "id": "sa_006",
+    "pertanyaan": "Aku bisa terbang, hinggap di bunga, sayapku indah. Siapakah aku?",
+    "jawaban": [
+      "kupu-kupu",
+      "kupu kupu",
+      "butterfly"
+    ],
+    "clue": "Berasal dari ulat 🦋"
+  },
+  {
+    "id": "sa_007",
+    "pertanyaan": "Aku bergaris hitam putih, hidup di alam liar Afrika. Siapakah aku?",
+    "jawaban": [
+      "zebra"
+    ],
+    "clue": "Mirip kuda 🦓"
+  },
+  {
+    "id": "sa_008",
+    "pertanyaan": "Aku pandai memanjat, berayun di pohon, dan suka pisang. Siapakah aku?",
+    "jawaban": [
+      "monyet",
+      "kera",
+      "monkey"
+    ],
+    "clue": "Primata lincah 🐒"
+  },
+  {
+    "id": "sa_009",
+    "pertanyaan": "Aku beruang besar, warna hitam putih, suka bambu. Siapakah aku?",
+    "jawaban": [
+      "panda"
+    ],
+    "clue": "Dari China 🐼"
+  },
+  {
+    "id": "sa_010",
+    "pertanyaan": "Aku hidup di laut, punya delapan tentakel, bisa menyemburkan tinta. Siapakah aku?",
+    "jawaban": [
+      "gurita",
+      "octopus"
+    ],
+    "clue": "Hewan cerdas tak bertulang 🐙"
+  },
+  {
+    "id": "sa_011",
+    "pertanyaan": "Aku jalannya sangat lambat, membawa cangkang rumahku kemana-mana. Siapakah aku?",
+    "jawaban": [
+      "siput",
+      "bekicot",
+      "keong",
+      "snail"
+    ],
+    "clue": "Berlendir 🐌"
+  },
+  {
+    "id": "sa_012",
+    "pertanyaan": "Aku punya cangkang keras, hidup di laut dan darat, umurku panjang. Siapakah aku?",
+    "jawaban": [
+      "kura-kura",
+      "kura kura",
+      "penyu",
+      "turtle"
+    ],
+    "clue": "Hewan lambat 🐢"
+  },
+  {
+    "id": "sa_013",
+    "pertanyaan": "Aku hidup di air, bernapas dengan insang, dan bersisik. Siapakah aku?",
+    "jawaban": [
+      "ikan",
+      "fish"
+    ],
+    "clue": "Beragam warna 🐟"
+  },
+  {
+    "id": "sa_014",
+    "pertanyaan": "Aku sangat besar, mamalia laut, menyemburkan air dari punggung. Siapakah aku?",
+    "jawaban": [
+      "paus",
+      "ikan paus",
+      "whale"
+    ],
+    "clue": "Terbesar di lautan 🐋"
+  },
+  {
+    "id": "sa_015",
+    "pertanyaan": "Aku burung yang tidak bisa terbang tapi jago berenang di kutub. Siapakah aku?",
+    "jawaban": [
+      "penguin",
+      "pinguin",
+      "penguin"
+    ],
+    "clue": "Suka udara dingin 🐧"
+  },
+  {
+    "id": "sa_016",
+    "pertanyaan": "Aku bisa merubah warna kulit untuk bersembunyi. Siapakah aku?",
+    "jawaban": [
+      "bunglon",
+      "chameleon"
+    ],
+    "clue": "Lidah panjang dan lengket 🦎"
+  },
+  {
+    "id": "sa_017",
+    "pertanyaan": "Aku punya delapan kaki dan suka membuat jaring. Siapakah aku?",
+    "jawaban": [
+      "laba-laba",
+      "laba laba",
+      "spider"
+    ],
+    "clue": "Pemakan serangga kecil 🕷️"
+  },
+  {
+    "id": "sa_018",
+    "pertanyaan": "Aku kecil, suaraku ngiung-ngiung, suka gigit dan hisap darah. Siapakah aku?",
+    "jawaban": [
+      "nyamuk",
+      "mosquito"
+    ],
+    "clue": "Bikin bentol 🦟"
+  },
+  {
+    "id": "sa_019",
+    "pertanyaan": "Aku membuat madu dan punya sengat di pantat. Siapakah aku?",
+    "jawaban": [
+      "lebah",
+      "tawon",
+      "bee"
+    ],
+    "clue": "Suka bunga 🐝"
+  },
+  {
+    "id": "sa_020",
+    "pertanyaan": "Aku berbulu putih/coklat, telingaku panjang, suka wortel. Siapakah aku?",
+    "jawaban": [
+      "kelinci",
+      "rabbit",
+      "bunny"
+    ],
+    "clue": "Jalannya melompat 🐇"
+  },
+  {
+    "id": "sa_021",
+    "pertanyaan": "Aku hidup di gurun pasir dan punya punuk di punggung. Siapakah aku?",
+    "jawaban": [
+      "unta",
+      "onta",
+      "camel"
+    ],
+    "clue": "Tahan tidak minum lama 🐪"
+  },
+  {
+    "id": "sa_022",
+    "pertanyaan": "Aku burung yang tidur siang hari dan bangun malam hari, mataku besar. Siapakah aku?",
+    "jawaban": [
+      "burung hantu",
+      "owl"
+    ],
+    "clue": "Lehernya bisa memutar 🦉"
+  },
+  {
+    "id": "sa_023",
+    "pertanyaan": "Aku burung yang pintar meniru perkataan manusia. Siapakah aku?",
+    "jawaban": [
+      "burung beo",
+      "beo",
+      "kakatua",
+      "parrot"
+    ],
+    "clue": "Bulu cerah 🦜"
+  },
+  {
+    "id": "sa_024",
+    "pertanyaan": "Aku berenang di danau/sungai, suaraku kwek kwek. Siapakah aku?",
+    "jawaban": [
+      "bebek",
+      "itik",
+      "duck"
+    ],
+    "clue": "Suka baris 🦆"
+  },
+  {
+    "id": "sa_025",
+    "pertanyaan": "Aku hewan melata tidak berkaki dan suka mendesis. Siapakah aku?",
+    "jawaban": [
+      "ular",
+      "snake"
+    ],
+    "clue": "Bisa berbisa 🐍"
+  },
+  {
+    "id": "sa_026",
+    "pertanyaan": "Aku mirip buaya, reptil besar dengan rahang kuat. Siapakah aku?",
+    "jawaban": [
+      "buaya",
+      "alligator",
+      "aligator"
+    ],
+    "clue": "Di rawa-rawa 🐊"
+  },
+  {
+    "id": "sa_027",
+    "pertanyaan": "Aku punya kantung di perut untuk menggendong bayi, suka melompat. Siapakah aku?",
+    "jawaban": [
+      "kanguru",
+      "kangguru",
+      "kangaroo"
+    ],
+    "clue": "Dari Australia 🦘"
+  },
+  {
+    "id": "sa_028",
+    "pertanyaan": "Aku burung berlari paling cepat tapi tak bisa terbang. Siapakah aku?",
+    "jawaban": [
+      "burung unta",
+      "ostrich"
+    ],
+    "clue": "Leher dan kaki sangat panjang 🦤"
+  },
+  {
+    "id": "sa_029",
+    "pertanyaan": "Aku suka mengumpulkan kacang, punya ekor mengembang. Siapakah aku?",
+    "jawaban": [
+      "tupai",
+      "bajing",
+      "squirrel"
+    ],
+    "clue": "Gesit di pohon 🐿️"
+  },
+  {
+    "id": "sa_030",
+    "pertanyaan": "Aku reptil purba berukuran besar yang sudah punah. Siapakah aku?",
+    "jawaban": [
+      "dinosaurus",
+      "dino",
+      "dinosaur"
+    ],
+    "clue": "Pernah menguasai bumi 🦖"
+  },
+  {
+    "id": "sa_031",
+    "pertanyaan": "Aku mamalia kecil pengerat, takut pada kucing. Siapakah aku?",
+    "jawaban": [
+      "tikus",
+      "mouse",
+      "rat"
+    ],
+    "clue": "Suka makan keju 🐀"
+  },
+  {
+    "id": "sa_032",
+    "pertanyaan": "Aku serangga kecil yang hidup berkoloni dan sangat kuat mengangkat beban. Siapakah aku?",
+    "jawaban": [
+      "semut",
+      "ant"
+    ],
+    "clue": "Suka yang manis-manis 🐜"
+  },
+  {
+    "id": "sa_033",
+    "pertanyaan": "Aku hewan besar bercula satu atau dua, kulitku tebal. Siapakah aku?",
+    "jawaban": [
+      "badak",
+      "rhinoceros",
+      "rhino"
+    ],
+    "clue": "Hewan langka 🦏"
+  },
+  {
+    "id": "sa_034",
+    "pertanyaan": "Aku sangat besar, makan rumput/air, mulutku terbuka lebar di sungai. Siapakah aku?",
+    "jawaban": [
+      "kuda nil",
+      "hippopotamus",
+      "hippo"
+    ],
+    "clue": "Suka berendam 🦛"
+  },
+  {
+    "id": "sa_035",
+    "pertanyaan": "Aku amfibi yang suka melompat, lidah panjang, berbunyi kruk-kruk. Siapakah aku?",
+    "jawaban": [
+      "katak",
+      "kodok",
+      "frog"
+    ],
+    "clue": "Bermula dari kecebong 🐸"
+  },
+  {
+    "id": "sa_036",
+    "pertanyaan": "Aku hewan laut berbentuk bintang. Siapakah aku?",
+    "jawaban": [
+      "bintang laut",
+      "starfish"
+    ],
+    "clue": "Tidak punya otak ⭐️"
+  },
+  {
+    "id": "sa_037",
+    "pertanyaan": "Aku capitku keras, jalannya menyamping di pantai. Siapakah aku?",
+    "jawaban": [
+      "kepiting",
+      "crab"
+    ],
+    "clue": "Warna merah bila direbus 🦀"
+  },
+  {
+    "id": "sa_038",
+    "pertanyaan": "Aku mirip payung transparan berenang di laut, bisa menyengat. Siapakah aku?",
+    "jawaban": [
+      "ubur-ubur",
+      "ubur ubur",
+      "jellyfish"
+    ],
+    "clue": "Lembut dan melayang 🪼"
+  },
+  {
+    "id": "sa_039",
+    "pertanyaan": "Aku karnivora malam, suka melolong ke arah bulan. Siapakah aku?",
+    "jawaban": [
+      "serigala",
+      "wolf"
+    ],
+    "clue": "Kerabat liar anjing 🐺"
+  },
+  {
+    "id": "sa_040",
+    "pertanyaan": "Aku unggas bermahkota, suka berkokok di pagi hari. Siapakah aku?",
+    "jawaban": [
+      "ayam",
+      "ayam jago",
+      "chicken",
+      "rooster"
+    ],
+    "clue": "Membangunkan orang tidur 🐓"
+  },
+  {
+    "id": "sa_041",
+    "pertanyaan": "Aku berwarna kuning, kaya protein, pohonku punya jantung. Siapakah aku?",
+    "jawaban": [
+      "pisang",
+      "gedang",
+      "banana"
+    ],
+    "clue": "Monyet sangat menyukainya 🍌"
+  },
+  {
+    "id": "sa_042",
+    "pertanyaan": "Aku merah atau hijau, manis dan renyah, guru sering diberi ini. Siapakah aku?",
+    "jawaban": [
+      "apel",
+      "apple"
+    ],
+    "clue": "Buah favorit Snow White 🍎"
+  },
+  {
+    "id": "sa_043",
+    "pertanyaan": "Aku besar, hijau di luar, merah di dalam dan banyak biji hitam. Siapakah aku?",
+    "jawaban": [
+      "semangka",
+      "watermelon"
+    ],
+    "clue": "Sangat menyegarkan saat panas 🍉"
+  },
+  {
+    "id": "sa_044",
+    "pertanyaan": "Aku berduri tajam, baunya menyengat tapi rasanya manis. Siapakah aku?",
+    "jawaban": [
+      "durian",
+      "duren"
+    ],
+    "clue": "Raja buah 🍈"
+  },
+  {
+    "id": "sa_045",
+    "pertanyaan": "Aku kuning dan asam, kaya vitamin C. Siapakah aku?",
+    "jawaban": [
+      "lemon",
+      "jeruk lemon"
+    ],
+    "clue": "Sering dibuat minuman 🍋"
+  },
+  {
+    "id": "sa_046",
+    "pertanyaan": "Aku bulat, warnanya oranye, harus dikupas sebelum dimakan. Siapakah aku?",
+    "jawaban": [
+      "jeruk",
+      "orange"
+    ],
+    "clue": "Rasa manis asam 🍊"
+  },
+  {
+    "id": "sa_047",
+    "pertanyaan": "Aku kecil-kecil berkelompok, ada hijau, ungu, atau merah. Siapakah aku?",
+    "jawaban": [
+      "anggur",
+      "grape",
+      "grapes"
+    ],
+    "clue": "Sering dibuat minuman wine 🍇"
+  },
+  {
+    "id": "sa_048",
+    "pertanyaan": "Aku berduri tajam di daun, warnaku kuning, di atasku ada mahkota. Siapakah aku?",
+    "jawaban": [
+      "nanas",
+      "pineapple"
+    ],
+    "clue": "Rumah Spongebob 🍍"
+  },
+  {
+    "id": "sa_049",
+    "pertanyaan": "Aku merah kecil dan punya bintik-bintik biji di luar. Siapakah aku?",
+    "jawaban": [
+      "stroberi",
+      "strawberry"
+    ],
+    "clue": "Asam manis bentuk hati 🍓"
+  },
+  {
+    "id": "sa_050",
+    "pertanyaan": "Aku hijau muda, bentukku seperti lonceng atau tetesan air, manis renyah. Siapakah aku?",
+    "jawaban": [
+      "jambu",
+      "jambu air"
+    ],
+    "clue": "Sering untuk rujak 🍐"
+  },
+  {
+    "id": "sa_051",
+    "pertanyaan": "Aku sayur panjang berwarna oranye, makanan kesukaan kelinci. Siapakah aku?",
+    "jawaban": [
+      "wortel",
+      "carrot"
+    ],
+    "clue": "Bagus untuk mata 🥕"
+  },
+  {
+    "id": "sa_052",
+    "pertanyaan": "Aku hijau bertumpuk seperti pohon kecil, sering dibuat sup. Siapakah aku?",
+    "jawaban": [
+      "brokoli",
+      "broccoli"
+    ],
+    "clue": "Sayuran sehat 🥦"
+  },
+  {
+    "id": "sa_053",
+    "pertanyaan": "Aku bulat berlapis-lapis, kalau dipotong bikin kamu menangis. Siapakah aku?",
+    "jawaban": [
+      "bawang",
+      "bawang merah",
+      "bawang bombay",
+      "onion"
+    ],
+    "clue": "Bumbu dapur 🧅"
+  },
+  {
+    "id": "sa_054",
+    "pertanyaan": "Aku buah berwarna hijau yang bagian dalamnya kuning/oranye pekat, bijiku besar di tengah. Siapakah aku?",
+    "jawaban": [
+      "alpukat",
+      "avocado"
+    ],
+    "clue": "Sering dijus 🥑"
+  },
+  {
+    "id": "sa_055",
+    "pertanyaan": "Aku bulat, kulit hijau kasar, dalamnya putih dan rasanya tidak ada. Siapakah aku?",
+    "jawaban": [
+      "labu siam",
+      "jipang"
+    ],
+    "clue": "Sering di sayur lodeh 🥒"
+  },
+  {
+    "id": "sa_056",
+    "pertanyaan": "Aku besar dan oranye, sering diukir saat Halloween. Siapakah aku?",
+    "jawaban": [
+      "labu",
+      "pumpkin"
+    ],
+    "clue": "Kendaraan Cinderella 🎃"
+  },
+  {
+    "id": "sa_057",
+    "pertanyaan": "Aku panjang hijau, sering dilalap atau dibuat acar. Siapakah aku?",
+    "jawaban": [
+      "timun",
+      "mentimun",
+      "cucumber"
+    ],
+    "clue": "Bikin segar 🥒"
+  },
+  {
+    "id": "sa_058",
+    "pertanyaan": "Aku sayuran berdaun hijau yang memberi Popeye kekuatan. Siapakah aku?",
+    "jawaban": [
+      "bayam",
+      "spinach"
+    ],
+    "clue": "Zat besi tinggi 🥬"
+  },
+  {
+    "id": "sa_059",
+    "pertanyaan": "Aku kecil, warnaku hijau atau merah, kalau digigit rasanya pedas. Siapakah aku?",
+    "jawaban": [
+      "cabai",
+      "cabe",
+      "chili"
+    ],
+    "clue": "Bumbu wajib sambal 🌶️"
+  },
+  {
+    "id": "sa_060",
+    "pertanyaan": "Aku panjang ungu, sering digoreng atau disambal balado. Siapakah aku?",
+    "jawaban": [
+      "terong",
+      "eggplant"
+    ],
+    "clue": "Kulitnya mengkilap 🍆"
+  },
+  {
+    "id": "sa_061",
+    "pertanyaan": "Aku putih dan bulat lonjong, kalau belum matang rasanya gatal. Siapakah aku?",
+    "jawaban": [
+      "talas"
+    ],
+    "clue": "Sering direbus atau digoreng 🍠"
+  },
+  {
+    "id": "sa_062",
+    "pertanyaan": "Aku merah dan bulat, biasa dipakai untuk sambal atau saus. Siapakah aku?",
+    "jawaban": [
+      "tomat",
+      "tomato"
+    ],
+    "clue": "Sayur atau buah? 🍅"
+  },
+  {
+    "id": "sa_063",
+    "pertanyaan": "Aku tumbuh di bawah tanah, bentukku lonjong tak beraturan, sering digoreng. Siapakah aku?",
+    "jawaban": [
+      "kentang",
+      "potato"
+    ],
+    "clue": "Bahan utama french fries 🥔"
+  },
+  {
+    "id": "sa_064",
+    "pertanyaan": "Aku butiran kuning berderet di tongkol, manis direbus atau dibakar. Siapakah aku?",
+    "jawaban": [
+      "jagung",
+      "corn"
+    ],
+    "clue": "Bisa jadi popcorn 🌽"
+  },
+  {
+    "id": "sa_065",
+    "pertanyaan": "Aku coklat kasar bergerigi di luar, air dan daging putihku segar. Siapakah aku?",
+    "jawaban": [
+      "kelapa",
+      "coconut"
+    ],
+    "clue": "Sering di pantai 🥥"
+  },
+  {
+    "id": "sa_066",
+    "pertanyaan": "Aku berkulit merah berambut tipis, rasaku manis, dagingku bening. Siapakah aku?",
+    "jawaban": [
+      "rambutan"
+    ],
+    "clue": "Buah khas tropis 🔴"
+  },
+  {
+    "id": "sa_067",
+    "pertanyaan": "Aku berkulit coklat halus, dagingku putih berbiji hitam, manis rasanya. Siapakah aku?",
+    "jawaban": [
+      "salak"
+    ],
+    "clue": "Kulit bersisik seperti ular 🐍"
+  },
+  {
+    "id": "sa_068",
+    "pertanyaan": "Aku kuning cerah panjang, bisa asam atau manis, biji besar di tengah. Siapakah aku?",
+    "jawaban": [
+      "mangga",
+      "mango"
+    ],
+    "clue": "Enak dirujak kalau muda 🥭"
+  },
+  {
+    "id": "sa_069",
+    "pertanyaan": "Aku bulat coklat berkulit keras, rasanya seperti ubi manis jika matang. Siapakah aku?",
+    "jawaban": [
+      "sawo"
+    ],
+    "clue": "Manis sekali coklatnya 🟤"
+  },
+  {
+    "id": "sa_070",
+    "pertanyaan": "Aku kulit ungu gelap kemerahan, dagingku putih bersegmen manis masam. Siapakah aku?",
+    "jawaban": [
+      "manggis",
+      "mangosteen"
+    ],
+    "clue": "Dagingnya menyerupai bawang putih segar 🟣"
+  },
+  {
+    "id": "sa_071",
+    "pertanyaan": "Aku bentuknya persegi muda/panjang, punya banyak saluran dan gambar, mengeluarkan suara. Siapakah aku?",
+    "jawaban": [
+      "televisi",
+      "tv",
+      "television"
+    ],
+    "clue": "Untuk menonton acara 📺"
+  },
+  {
+    "id": "sa_072",
+    "pertanyaan": "Aku dingin di dalam, digunakan untuk mengawetkan makanan dan minuman. Siapakah aku?",
+    "jawaban": [
+      "kulkas",
+      "lemari es",
+      "refrigerator"
+    ],
+    "clue": "Pembuat es batu 🧊"
+  },
+  {
+    "id": "sa_073",
+    "pertanyaan": "Aku empuk, kau gunakan aku setiap malam untuk bersandar. Siapakah aku?",
+    "jawaban": [
+      "bantal",
+      "pillow"
+    ],
+    "clue": "Teman tidurmu 🛌"
+  },
+  {
+    "id": "sa_074",
+    "pertanyaan": "Aku alat untuk membersihkan debu di lantai, aku terbuat dari bulu/ijuk. Siapakah aku?",
+    "jawaban": [
+      "sapu",
+      "broom"
+    ],
+    "clue": "Alat kebersihan 🧹"
+  },
+  {
+    "id": "sa_075",
+    "pertanyaan": "Aku punya empat kaki, untuk meletakkan makanan atau belajar. Siapakah aku?",
+    "jawaban": [
+      "meja",
+      "table"
+    ],
+    "clue": "Biasanya dipasangkan dengan kursi 🪑"
+  },
+  {
+    "id": "sa_076",
+    "pertanyaan": "Aku memutar udaraku agar ruangan menjadi sejuk. Siapakah aku?",
+    "jawaban": [
+      "kipas angin",
+      "kipas",
+      "fan"
+    ],
+    "clue": "Bisa menoleh kanan kiri 🌬️"
+  },
+  {
+    "id": "sa_077",
+    "pertanyaan": "Aku bercahaya di kegelapan saat listrik menyala. Siapakah aku?",
+    "jawaban": [
+      "lampu",
+      "bohlam",
+      "light bulb"
+    ],
+    "clue": "Menempel di atap plafon 💡"
+  },
+  {
+    "id": "sa_078",
+    "pertanyaan": "Aku benda persegi dengan kaca, tempatmu melihat bayangan dirimu sendiri. Siapakah aku?",
+    "jawaban": [
+      "cermin",
+      "kaca",
+      "mirror"
+    ],
+    "clue": "Sering di kamar mandi / meja rias 🪞"
+  },
+  {
+    "id": "sa_079",
+    "pertanyaan": "Aku pintu keluar air, punya putaran untuk menyalakan dan mematikan. Siapakah aku?",
+    "jawaban": [
+      "keran",
+      "keran air",
+      "faucet"
+    ],
+    "clue": "Biasa di wastafel 🚰"
+  },
+  {
+    "id": "sa_080",
+    "pertanyaan": "Aku berbentuk tabung panjang, mengeluarkan pasta untuk gigimu. Siapakah aku?",
+    "jawaban": [
+      "odol",
+      "pasta gigi",
+      "toothpaste"
+    ],
+    "clue": "Teman sikat gigi 🪥"
+  },
+  {
+    "id": "sa_081",
+    "pertanyaan": "Aku alat besi yang panas, membuat pakaianmu rapi dan tidak lecek. Siapakah aku?",
+    "jawaban": [
+      "setrika",
+      "gosokan",
+      "iron"
+    ],
+    "clue": "Jangan sentuh bawahnya 🔥"
+  },
+  {
+    "id": "sa_082",
+    "pertanyaan": "Aku benda besar tempat mencuci pakaian kotor yang berputar. Siapakah aku?",
+    "jawaban": [
+      "mesin cuci",
+      "washing machine"
+    ],
+    "clue": "Pakaian jadi bersih 🧺"
+  },
+  {
+    "id": "sa_083",
+    "pertanyaan": "Aku alat komunikasi kecil bercahaya yang tidak pernah lepas dari tanganmu. Siapakah aku?",
+    "jawaban": [
+      "hp",
+      "handphone",
+      "ponsel",
+      "smartphone"
+    ],
+    "clue": "Alat telekomunikasi 📱"
+  },
+  {
+    "id": "sa_084",
+    "pertanyaan": "Aku penunjuk waktu, jarumku berputar tanpa henti menempel di dinding. Siapakah aku?",
+    "jawaban": [
+      "jam dinding",
+      "jam",
+      "clock"
+    ],
+    "clue": "Berbunyi tik tok 🕰️"
+  },
+  {
+    "id": "sa_085",
+    "pertanyaan": "Aku tempat menyimpan pakaianmu, terbuat dari kayu atau plastik. Siapakah aku?",
+    "jawaban": [
+      "lemari",
+      "lemari pakaian",
+      "wardrobe"
+    ],
+    "clue": "Banyak bajumu di sini 🚪"
+  },
+  {
+    "id": "sa_086",
+    "pertanyaan": "Aku melindungi jendela dari sinar matahari yang masuk, kainku panjang. Siapakah aku?",
+    "jawaban": [
+      "gorden",
+      "tirai",
+      "curtain"
+    ],
+    "clue": "Bisa ditarik ke samping 🏡"
+  },
+  {
+    "id": "sa_087",
+    "pertanyaan": "Aku tajam di dapur, digunakan untuk memotong bawang dan daging. Siapakah aku?",
+    "jawaban": [
+      "pisau",
+      "knife"
+    ],
+    "clue": "Hati-hati jarimu 🔪"
+  },
+  {
+    "id": "sa_088",
+    "pertanyaan": "Aku datar dan ceper, tempat meletakkan nasimu saat makan. Siapakah aku?",
+    "jawaban": [
+      "piring",
+      "plate"
+    ],
+    "clue": "Bisa pecah kalau jatuh 🍽️"
+  },
+  {
+    "id": "sa_089",
+    "pertanyaan": "Aku bergagang panjang, kepalaku cekung untuk menyendok kuah sayur. Siapakah aku?",
+    "jawaban": [
+      "sendok sayur",
+      "centong",
+      "ladle"
+    ],
+    "clue": "Teman panci 🍲"
+  },
+  {
+    "id": "sa_090",
+    "pertanyaan": "Aku tempat air mendidih atau memasak sup besar di kompor. Siapakah aku?",
+    "jawaban": [
+      "panci",
+      "pot"
+    ],
+    "clue": "Punya dua gagang 🥘"
+  },
+  {
+    "id": "sa_091",
+    "pertanyaan": "Aku leherku botol kecil, aku berisi air harum untuk tubuhmu. Siapakah aku?",
+    "jawaban": [
+      "parfum",
+      "minyak wangi",
+      "perfume"
+    ],
+    "clue": "Bikin wangi ✨"
+  },
+  {
+    "id": "sa_092",
+    "pertanyaan": "Aku untuk membersihkan badan, berbusa jika kena air, harum baunya. Siapakah aku?",
+    "jawaban": [
+      "sabun",
+      "soap"
+    ],
+    "clue": "Biasa di kamar mandi 🧼"
+  },
+  {
+    "id": "sa_093",
+    "pertanyaan": "Aku cair dan digunakan agar rambutmu wangi dan tidak berketombe. Siapakah aku?",
+    "jawaban": [
+      "sampo",
+      "shampoo"
+    ],
+    "clue": "Dipakai di rambut 🚿"
+  },
+  {
+    "id": "sa_094",
+    "pertanyaan": "Aku lembaran tebal, ditaruh di lantai, enak untuk diduduki dan menghangatkan lantai. Siapakah aku?",
+    "jawaban": [
+      "karpet",
+      "ambal",
+      "rug"
+    ],
+    "clue": "Biasa di ruang tamu 🧶"
+  },
+  {
+    "id": "sa_095",
+    "pertanyaan": "Aku memancarkan api panas, dipakai ibu untuk memasak. Siapakah aku?",
+    "jawaban": [
+      "kompor",
+      "stove"
+    ],
+    "clue": "Menggunakan gas/listrik 🍳"
+  },
+  {
+    "id": "sa_096",
+    "pertanyaan": "Aku kain lembut yang membungkusmu saat tidur agar tidak kedinginan. Siapakah aku?",
+    "jawaban": [
+      "selimut",
+      "blanket"
+    ],
+    "clue": "Pasangan bantal 🛌"
+  },
+  {
+    "id": "sa_097",
+    "pertanyaan": "Aku benda bergigi banyak, merapikan rambutmu yang kusut. Siapakah aku?",
+    "jawaban": [
+      "sisir",
+      "comb"
+    ],
+    "clue": "Dipakai di kepala 💇"
+  },
+  {
+    "id": "sa_098",
+    "pertanyaan": "Aku mangkuk bulat tempatmu buang air dan membuang kotoran. Siapakah aku?",
+    "jawaban": [
+      "kloset",
+      "wc",
+      "toilet"
+    ],
+    "clue": "Ada siramannya 🚽"
+  },
+  {
+    "id": "sa_099",
+    "pertanyaan": "Aku diputar untuk mengunci dan menahan sesuatu, pasanganku adalah baut. Siapakah aku?",
+    "jawaban": [
+      "mur",
+      "nut"
+    ],
+    "clue": "Besi kecil 🔩"
+  },
+  {
+    "id": "sa_100",
+    "pertanyaan": "Aku benda besar untuk memanggang kue atau roti, sangat panas. Siapakah aku?",
+    "jawaban": [
+      "oven",
+      "microwave"
+    ],
+    "clue": "Membakar roti 🍞"
+  },
+  {
+    "id": "sa_101",
+    "pertanyaan": "Aku alas kaki saat kamu berjalan di luar rumah, kadang ada tali. Siapakah aku?",
+    "jawaban": [
+      "sepatu",
+      "shoes"
+    ],
+    "clue": "Melindungi kaki 👟"
+  },
+  {
+    "id": "sa_102",
+    "pertanyaan": "Aku tas pinggang atau kantong kain tempat menyimpan uang dan kartu. Siapakah aku?",
+    "jawaban": [
+      "dompet",
+      "wallet"
+    ],
+    "clue": "Benda penting saat belanja 👛"
+  },
+  {
+    "id": "sa_103",
+    "pertanyaan": "Aku melindungi rumahmu dari luar, perlu diputar dengan kunci. Siapakah aku?",
+    "jawaban": [
+      "gembok",
+      "padlock"
+    ],
+    "clue": "Kuat terbuat dari besi 🔒"
+  },
+  {
+    "id": "sa_104",
+    "pertanyaan": "Aku wadah kecil dengan lubang di atas untuk menuang merica atau garam. Siapakah aku?",
+    "jawaban": [
+      "botol garam",
+      "tempat garam"
+    ],
+    "clue": "Bumbu kecil 🧂"
+  },
+  {
+    "id": "sa_105",
+    "pertanyaan": "Aku alat untuk membuka baut yang kepalanya ada plus atau minus. Siapakah aku?",
+    "jawaban": [
+      "obeng",
+      "screwdriver"
+    ],
+    "clue": "Alat pertukangan 🛠️"
+  },
+  {
+    "id": "sa_106",
+    "pertanyaan": "Aku alat yang digunakan untuk memukul paku agar menancap di kayu. Siapakah aku?",
+    "jawaban": [
+      "palu",
+      "martil",
+      "hammer"
+    ],
+    "clue": "Besi berat bergagang 🔨"
+  },
+  {
+    "id": "sa_107",
+    "pertanyaan": "Aku wadah yang membantumu membuang sampah, jangan lupa tutupku. Siapakah aku?",
+    "jawaban": [
+      "tempat sampah",
+      "tong sampah",
+      "trash can"
+    ],
+    "clue": "Agar rumah bersih 🗑️"
+  },
+  {
+    "id": "sa_108",
+    "pertanyaan": "Aku menyedot debu di karpet dan lantai menggunakan mesin yang bising. Siapakah aku?",
+    "jawaban": [
+      "vacuum cleaner",
+      "penyedot debu"
+    ],
+    "clue": "Modern dan cepat 🌪️"
+  },
+  {
+    "id": "sa_109",
+    "pertanyaan": "Aku menutupi bagian atas rumahmu, melindungi dari hujan. Siapakah aku?",
+    "jawaban": [
+      "atap",
+      "genteng",
+      "roof"
+    ],
+    "clue": "Bagian paling atas 🏠"
+  },
+  {
+    "id": "sa_110",
+    "pertanyaan": "Aku buku besar dengan banyak gambar kenangan masa lalu. Siapakah aku?",
+    "jawaban": [
+      "album foto",
+      "album",
+      "photo album"
+    ],
+    "clue": "Penuh nostalgia 📸"
+  },
+  {
+    "id": "sa_111",
+    "pertanyaan": "Aku punya banyak halaman, berisi tulisan untuk dipelajari. Siapakah aku?",
+    "jawaban": [
+      "buku",
+      "kitab",
+      "book"
+    ],
+    "clue": "Sering dibawa pelajar 📚"
+  },
+  {
+    "id": "sa_112",
+    "pertanyaan": "Aku batang kayu bermata arang, untuk menulis, dan bisa dihapus. Siapakah aku?",
+    "jawaban": [
+      "pensil",
+      "pencil"
+    ],
+    "clue": "Harus diraut kalau tumpul ✏️"
+  },
+  {
+    "id": "sa_113",
+    "pertanyaan": "Aku benda cair berwarna, dipakai untuk menulis tanpa bisa dihapus mudah. Siapakah aku?",
+    "jawaban": [
+      "pulpen",
+      "pena",
+      "ballpoint",
+      "pen"
+    ],
+    "clue": "Warna hitam atau biru 🖊️"
+  },
+  {
+    "id": "sa_114",
+    "pertanyaan": "Aku alat bantu untuk mengukur panjang dan membuat garis lurus. Siapakah aku?",
+    "jawaban": [
+      "penggaris",
+      "mistar",
+      "ruler"
+    ],
+    "clue": "Ada angka-angkanya 📏"
+  },
+  {
+    "id": "sa_115",
+    "pertanyaan": "Aku menghapus kesalahan yang kau buat dengan pensil. Siapakah aku?",
+    "jawaban": [
+      "penghapus",
+      "stip",
+      "eraser"
+    ],
+    "clue": "Terbuat dari karet 🧽"
+  },
+  {
+    "id": "sa_116",
+    "pertanyaan": "Aku wadah yang kamu gendong, berisi semua alat sekolahmu. Siapakah aku?",
+    "jawaban": [
+      "tas",
+      "tas ransel",
+      "bag",
+      "backpack"
+    ],
+    "clue": "Di punggung 🎒"
+  },
+  {
+    "id": "sa_117",
+    "pertanyaan": "Aku papan putih yang besar, tempat guru menulis dengan spidol. Siapakah aku?",
+    "jawaban": [
+      "papan tulis",
+      "whiteboard",
+      "papan"
+    ],
+    "clue": "Di depan kelas 🏫"
+  },
+  {
+    "id": "sa_118",
+    "pertanyaan": "Aku alat tajam yang memutar, meruncingkan kembali alat tulismu yang tumpul. Siapakah aku?",
+    "jawaban": [
+      "rautan",
+      "serutan",
+      "sharpener"
+    ],
+    "clue": "Pasangan pensil ✂️"
+  },
+  {
+    "id": "sa_119",
+    "pertanyaan": "Aku berwarna cerah, meng-highlight kata-kata penting di bukumu. Siapakah aku?",
+    "jawaban": [
+      "stabilo",
+      "highlighter"
+    ],
+    "clue": "Tinta fosfor 🖍️"
+  },
+  {
+    "id": "sa_120",
+    "pertanyaan": "Aku memiliki tinta besar, guru pakaimu untuk menulis di whiteboard. Siapakah aku?",
+    "jawaban": [
+      "spidol",
+      "marker"
+    ],
+    "clue": "Bisa diisi ulang 🖊️"
+  },
+  {
+    "id": "sa_121",
+    "pertanyaan": "Aku penjepit kertas, bentukku kawat melengkung kecil. Siapakah aku?",
+    "jawaban": [
+      "klip kertas",
+      "paper clip",
+      "klip"
+    ],
+    "clue": "Menyatukan kertas 📎"
+  },
+  {
+    "id": "sa_122",
+    "pertanyaan": "Aku cairan putih, digunakan untuk menghapus coretan pulpen di kertas. Siapakah aku?",
+    "jawaban": [
+      "tipe x",
+      "tipp-ex",
+      "correction fluid"
+    ],
+    "clue": "Putih dan cepat kering 🖌️"
+  },
+  {
+    "id": "sa_123",
+    "pertanyaan": "Aku alat menjepret lembaran kertas dengan besi kecil agar menyatu kencang. Siapakah aku?",
+    "jawaban": [
+      "stapler",
+      "steples",
+      "hecter"
+    ],
+    "clue": "Bunyinya jepret 🖇️"
+  },
+  {
+    "id": "sa_124",
+    "pertanyaan": "Aku batang putih rapuh, zaman dulu dipakai guru nulis di papan hitam. Siapakah aku?",
+    "jawaban": [
+      "kapur",
+      "kapur tulis",
+      "chalk"
+    ],
+    "clue": "Debunya banyak 🌫️"
+  },
+  {
+    "id": "sa_125",
+    "pertanyaan": "Aku kotak kecil yang isinya berbagai macam warna untuk menggambar. Siapakah aku?",
+    "jawaban": [
+      "krayon",
+      "pensil warna",
+      "crayon"
+    ],
+    "clue": "Kesukaan anak TK 🖍️"
+  },
+  {
+    "id": "sa_126",
+    "pertanyaan": "Aku bulat seperti bola dunia mini, tempatmu mencari letak negara. Siapakah aku?",
+    "jawaban": [
+      "globe",
+      "bola dunia"
+    ],
+    "clue": "Peta bulat 🌍"
+  },
+  {
+    "id": "sa_127",
+    "pertanyaan": "Aku gambar datar yang menunjukkan jalan, kota, dan gunung. Siapakah aku?",
+    "jawaban": [
+      "peta",
+      "map"
+    ],
+    "clue": "Bisa dilipat 🗺️"
+  },
+  {
+    "id": "sa_128",
+    "pertanyaan": "Aku tempat khusus pensil, pulpen, dan penggaris agar tidak tercecer. Siapakah aku?",
+    "jawaban": [
+      "tempat pensil",
+      "kotak pensil",
+      "pencil case"
+    ],
+    "clue": "Biasa masuk tas 👝"
+  },
+  {
+    "id": "sa_129",
+    "pertanyaan": "Aku cairan kental yang merekatkan dua kertas menjadi satu. Siapakah aku?",
+    "jawaban": [
+      "lem",
+      "glue"
+    ],
+    "clue": "Bikin lengket 🧴"
+  },
+  {
+    "id": "sa_130",
+    "pertanyaan": "Aku alat beroda dua dari logam, tajam satu sisi untuk memotong kertas. Siapakah aku?",
+    "jawaban": [
+      "gunting",
+      "scissors"
+    ],
+    "clue": "Awas kena tangan ✂️"
+  },
+  {
+    "id": "sa_131",
+    "pertanyaan": "Aku alat elektronik dengan banyak tombol huruf dan layar, untuk tugas. Siapakah aku?",
+    "jawaban": [
+      "laptop",
+      "komputer",
+      "notebook"
+    ],
+    "clue": "Punya keyboard 💻"
+  },
+  {
+    "id": "sa_132",
+    "pertanyaan": "Aku lembaran putih tipis, terbuat dari kayu, tempat kamu mencoret. Siapakah aku?",
+    "jawaban": [
+      "kertas",
+      "paper"
+    ],
+    "clue": "Bisa di-print 📄"
+  },
+  {
+    "id": "sa_133",
+    "pertanyaan": "Aku buku kecil khusus berisi jadwal dan PR mu setiap hari. Siapakah aku?",
+    "jawaban": [
+      "agenda",
+      "buku agenda",
+      "diary"
+    ],
+    "clue": "Pengingat tugas 📒"
+  },
+  {
+    "id": "sa_134",
+    "pertanyaan": "Aku angka-angka tombol kecil yang membantu menghitung perkalian rumit. Siapakah aku?",
+    "jawaban": [
+      "kalkulator",
+      "calculator"
+    ],
+    "clue": "Ada simbol +, -, x, / 🧮"
+  },
+  {
+    "id": "sa_135",
+    "pertanyaan": "Aku pakaian seragam yang ada di lehermu, biasanya merah di SD. Siapakah aku?",
+    "jawaban": [
+      "dasi",
+      "tie"
+    ],
+    "clue": "Diikat rapi 👔"
+  },
+  {
+    "id": "sa_136",
+    "pertanyaan": "Aku sepatu khusus warna hitam berbahan kulit/kain untuk ke sekolah. Siapakah aku?",
+    "jawaban": [
+      "sepatu sekolah"
+    ],
+    "clue": "Harus warna hitam 👞"
+  },
+  {
+    "id": "sa_137",
+    "pertanyaan": "Aku kotak yang isinya bekal makanan dari ibumu. Siapakah aku?",
+    "jawaban": [
+      "kotak makan",
+      "tempat makan",
+      "lunch box"
+    ],
+    "clue": "Disantap saat istirahat 🍱"
+  },
+  {
+    "id": "sa_138",
+    "pertanyaan": "Aku jarum tajam berjangka untuk menggambar lingkaran sempurna. Siapakah aku?",
+    "jawaban": [
+      "jangka",
+      "compass"
+    ],
+    "clue": "Pelajaran Matematika 📐"
+  },
+  {
+    "id": "sa_139",
+    "pertanyaan": "Aku berbentuk setengah lingkaran, digunakan untuk mengukur sudut. Siapakah aku?",
+    "jawaban": [
+      "busur",
+      "busur derajat",
+      "protractor"
+    ],
+    "clue": "Bening dengan angka 📏"
+  },
+  {
+    "id": "sa_140",
+    "pertanyaan": "Aku dokumen di akhir semester yang berisi nilai-nilaimu. Siapakah aku?",
+    "jawaban": [
+      "rapor",
+      "raport"
+    ],
+    "clue": "Ditandatangani orang tua 📜"
+  },
+  {
+    "id": "sa_141",
+    "pertanyaan": "Aku roda empat yang berlari di jalan, pakai bensin dan ada setir. Siapakah aku?",
+    "jawaban": [
+      "mobil",
+      "car"
+    ],
+    "clue": "Punya wiper 🚗"
+  },
+  {
+    "id": "sa_142",
+    "pertanyaan": "Aku kuda besi beroda dua, sangat ramai di jalanan Indonesia. Siapakah aku?",
+    "jawaban": [
+      "motor",
+      "sepeda motor",
+      "motorcycle"
+    ],
+    "clue": "Harus pakai helm 🏍️"
+  },
+  {
+    "id": "sa_143",
+    "pertanyaan": "Aku panjang merayap di atas rel besi, membawamu antarkota. Siapakah aku?",
+    "jawaban": [
+      "kereta",
+      "kereta api",
+      "train"
+    ],
+    "clue": "Berhenti di stasiun 🚂"
+  },
+  {
+    "id": "sa_144",
+    "pertanyaan": "Aku burung besi raksasa yang membawamu terbang lintas negara. Siapakah aku?",
+    "jawaban": [
+      "pesawat",
+      "pesawat terbang",
+      "airplane"
+    ],
+    "clue": "Parkir di bandara ✈️"
+  },
+  {
+    "id": "sa_145",
+    "pertanyaan": "Aku mengapung di laut, ukuran besar dan membawa kontainer/penumpang. Siapakah aku?",
+    "jawaban": [
+      "kapal",
+      "kapal laut",
+      "ship"
+    ],
+    "clue": "Bersandar di pelabuhan 🚢"
+  },
+  {
+    "id": "sa_146",
+    "pertanyaan": "Aku punya dua roda tapi kamu harus mengayuhku agar bisa maju. Siapakah aku?",
+    "jawaban": [
+      "sepeda",
+      "bicycle"
+    ],
+    "clue": "Sehat tanpa polusi 🚲"
+  },
+  {
+    "id": "sa_147",
+    "pertanyaan": "Aku mobil besar berbodi panjang, membawa puluhan penumpang sekaligus. Siapakah aku?",
+    "jawaban": [
+      "bus",
+      "bis"
+    ],
+    "clue": "Berhenti di halte/terminal 🚌"
+  },
+  {
+    "id": "sa_148",
+    "pertanyaan": "Aku kendaraan militer beroda rantai, sangat kuat dan punya meriam. Siapakah aku?",
+    "jawaban": [
+      "tank"
+    ],
+    "clue": "Kendaraan perang 🪖"
+  },
+  {
+    "id": "sa_149",
+    "pertanyaan": "Aku menyelam dalam di bawah laut, digunakan angkatan laut. Siapakah aku?",
+    "jawaban": [
+      "kapal selam",
+      "submarine"
+    ],
+    "clue": "Punya periskop ⚓"
+  },
+  {
+    "id": "sa_150",
+    "pertanyaan": "Aku terbang dengan baling-baling besar di atas kepalaku, bisa diam di udara. Siapakah aku?",
+    "jawaban": [
+      "helikopter",
+      "helicopter"
+    ],
+    "clue": "Mendarat tegak lurus 🚁"
+  },
+  {
+    "id": "sa_151",
+    "pertanyaan": "Aku meluncur sangat cepat menembus luar angkasa menuju bulan. Siapakah aku?",
+    "jawaban": [
+      "roket",
+      "rocket"
+    ],
+    "clue": "Hitung mundur sebelum meluncur 🚀"
+  },
+  {
+    "id": "sa_152",
+    "pertanyaan": "Aku mobil yang bernyanyi nyaring membawa orang sakit ke rumah sakit. Siapakah aku?",
+    "jawaban": [
+      "ambulans",
+      "ambulance"
+    ],
+    "clue": "Berbunyi ngiung-ngiung 🚑"
+  },
+  {
+    "id": "sa_153",
+    "pertanyaan": "Aku mobil merah besar menyemprot air, datang jika ada api. Siapakah aku?",
+    "jawaban": [
+      "mobil pemadam",
+      "truk pemadam",
+      "fire truck"
+    ],
+    "clue": "Menyelamatkan nyawa 🚒"
+  },
+  {
+    "id": "sa_154",
+    "pertanyaan": "Aku mobil polisi yang punya lampu kedap-kedip di atap. Siapakah aku?",
+    "jawaban": [
+      "mobil polisi",
+      "police car"
+    ],
+    "clue": "Mengejar penjahat 🚓"
+  },
+  {
+    "id": "sa_155",
+    "pertanyaan": "Aku gerobak roda tiga berisik yang memakai mesin, khas di Jakarta. Siapakah aku?",
+    "jawaban": [
+      "bajaj"
+    ],
+    "clue": "Warna oranye/biru 🛺"
+  },
+  {
+    "id": "sa_156",
+    "pertanyaan": "Aku ditarik oleh kuda, dulu kendaraan utama di keraton/jalan. Siapakah aku?",
+    "jawaban": [
+      "delman",
+      "andong",
+      "dokar"
+    ],
+    "clue": "Ada pak kusir 🐎"
+  },
+  {
+    "id": "sa_157",
+    "pertanyaan": "Aku perahu ramping yang didayung dengan bilah bambu/kayu. Siapakah aku?",
+    "jawaban": [
+      "sampan",
+      "kano",
+      "boat"
+    ],
+    "clue": "Biasa di sungai 🛶"
+  },
+  {
+    "id": "sa_158",
+    "pertanyaan": "Aku kendaraan bak terbuka di belakang untuk mengangkut barang. Siapakah aku?",
+    "jawaban": [
+      "truk",
+      "mobil pickup",
+      "truck"
+    ],
+    "clue": "Muatan berat 🛻"
+  },
+  {
+    "id": "sa_159",
+    "pertanyaan": "Aku balon raksasa yang mengudara menggunakan udara panas dan keranjang. Siapakah aku?",
+    "jawaban": [
+      "balon udara",
+      "hot air balloon"
+    ],
+    "clue": "Terbang tenang 🎈"
+  },
+  {
+    "id": "sa_160",
+    "pertanyaan": "Aku papan kecil beroda empat, dimainkan dengan kaki dan trik melompat. Siapakah aku?",
+    "jawaban": [
+      "skateboard",
+      "papan luncur"
+    ],
+    "clue": "Dimainkan anak muda 🛹"
+  },
+  {
+    "id": "sa_161",
+    "pertanyaan": "Aku bola gas raksasa yang panas dan menyinari bumi di siang hari. Siapakah aku?",
+    "jawaban": [
+      "matahari",
+      "sun",
+      "mentari"
+    ],
+    "clue": "Pusat tata surya ☀️"
+  },
+  {
+    "id": "sa_162",
+    "pertanyaan": "Aku batu besar yang bersinar pucat di malam hari karena pantulan sinar. Siapakah aku?",
+    "jawaban": [
+      "bulan",
+      "moon"
+    ],
+    "clue": "Punya fase sabit dan purnama 🌙"
+  },
+  {
+    "id": "sa_163",
+    "pertanyaan": "Aku titik-titik cahaya kecil yang berkelap-kelip indah di langit malam. Siapakah aku?",
+    "jawaban": [
+      "bintang",
+      "star",
+      "stars"
+    ],
+    "clue": "Sangat jauh 🌟"
+  },
+  {
+    "id": "sa_164",
+    "pertanyaan": "Aku gumpalan kapas putih atau abu-abu di langit. Siapakah aku?",
+    "jawaban": [
+      "awan",
+      "cloud"
+    ],
+    "clue": "Menurunkan hujan ☁️"
+  },
+  {
+    "id": "sa_165",
+    "pertanyaan": "Aku air yang jatuh dari langit menyirami bumi. Siapakah aku?",
+    "jawaban": [
+      "hujan",
+      "rain"
+    ],
+    "clue": "Membuat basah kuyup 🌧️"
+  },
+  {
+    "id": "sa_166",
+    "pertanyaan": "Aku jembatan warna-warni di langit setelah hujan reda. Siapakah aku?",
+    "jawaban": [
+      "pelangi",
+      "rainbow"
+    ],
+    "clue": "Mejikuhibiniu 🌈"
+  },
+  {
+    "id": "sa_167",
+    "pertanyaan": "Aku kilatan cahaya terang di langit menyertai suara menggelegar. Siapakah aku?",
+    "jawaban": [
+      "petir",
+      "kilat",
+      "lightning"
+    ],
+    "clue": "Sangat berbahaya ⚡"
+  },
+  {
+    "id": "sa_168",
+    "pertanyaan": "Aku udara yang bergerak, bisa sepoi-sepoi atau kencang badai. Siapakah aku?",
+    "jawaban": [
+      "angin",
+      "wind"
+    ],
+    "clue": "Menerbangkan layang-layang 🌬️"
+  },
+  {
+    "id": "sa_169",
+    "pertanyaan": "Aku daratan tinggi yang menjulang ke awan, kadang mengeluarkan lahar. Siapakah aku?",
+    "jawaban": [
+      "gunung",
+      "mountain"
+    ],
+    "clue": "Puncaknya dingin ⛰️"
+  },
+  {
+    "id": "sa_170",
+    "pertanyaan": "Aku kumpulan air asin yang sangat luas di bumi. Siapakah aku?",
+    "jawaban": [
+      "laut",
+      "lautan",
+      "ocean",
+      "sea"
+    ],
+    "clue": "Banyak ikannya 🌊"
+  },
+  {
+    "id": "sa_171",
+    "pertanyaan": "Aku butiran halus di pinggir laut tempatmu bermain membuat istana. Siapakah aku?",
+    "jawaban": [
+      "pasir",
+      "sand"
+    ],
+    "clue": "Berwarna coklat/putih 🏖️"
+  },
+  {
+    "id": "sa_172",
+    "pertanyaan": "Aku air tawar besar yang mengalir dari gunung menuju lautan. Siapakah aku?",
+    "jawaban": [
+      "sungai",
+      "kali",
+      "river"
+    ],
+    "clue": "Panjang dan berkelok 🏞️"
+  },
+  {
+    "id": "sa_173",
+    "pertanyaan": "Aku tempat lapang berisi pepohonan rindang dan banyak satwa liar. Siapakah aku?",
+    "jawaban": [
+      "hutan",
+      "forest"
+    ],
+    "clue": "Paru-paru dunia 🌳"
+  },
+  {
+    "id": "sa_174",
+    "pertanyaan": "Aku lelehan panas berwarna merah/oranye yang keluar dari gunung berapi. Siapakah aku?",
+    "jawaban": [
+      "lahar",
+      "lava"
+    ],
+    "clue": "Membakar apa saja 🌋"
+  },
+  {
+    "id": "sa_175",
+    "pertanyaan": "Aku kumpulan air diam yang besar di daratan, dikelilingi tanah. Siapakah aku?",
+    "jawaban": [
+      "danau",
+      "lake"
+    ],
+    "clue": "Contohnya Toba 🛶"
+  },
+  {
+    "id": "sa_176",
+    "pertanyaan": "Aku tumbuhan hijau menutupi lapangan bola yang suka dimakan sapi. Siapakah aku?",
+    "jawaban": [
+      "rumput",
+      "grass"
+    ],
+    "clue": "Harus rajin dipotong 🌱"
+  },
+  {
+    "id": "sa_177",
+    "pertanyaan": "Aku kristal es putih yang turun dari langit di negara musim dingin. Siapakah aku?",
+    "jawaban": [
+      "salju",
+      "snow"
+    ],
+    "clue": "Dingin sekali ❄️"
+  },
+  {
+    "id": "sa_178",
+    "pertanyaan": "Aku tanah gersang berpasir, sangat panas di siang hari dan tidak ada air. Siapakah aku?",
+    "jawaban": [
+      "gurun",
+      "padang pasir",
+      "desert"
+    ],
+    "clue": "Habitat unta 🏜️"
+  },
+  {
+    "id": "sa_179",
+    "pertanyaan": "Aku aliran air yang jatuh vertikal dari tebing tinggi ke bawah. Siapakah aku?",
+    "jawaban": [
+      "air terjun",
+      "waterfall"
+    ],
+    "clue": "Suaranya gemuruh 🌊"
+  },
+  {
+    "id": "sa_180",
+    "pertanyaan": "Aku planet ketiga dari matahari, rumah bagi semua manusia. Siapakah aku?",
+    "jawaban": [
+      "bumi",
+      "earth"
+    ],
+    "clue": "Warnanya biru hijau 🌍"
+  },
+  {
+    "id": "sa_181",
+    "pertanyaan": "Aku menyembuhkan orang sakit, memberimu obat, aku bekerja di rumah sakit. Siapakah aku?",
+    "jawaban": [
+      "dokter",
+      "doctor"
+    ],
+    "clue": "Pakai jas putih 🩺"
+  },
+  {
+    "id": "sa_182",
+    "pertanyaan": "Aku mengatur lalu lintas dan menangkap penjahat. Siapakah aku?",
+    "jawaban": [
+      "polisi",
+      "police",
+      "policeman"
+    ],
+    "clue": "Pakai seragam coklat 👮"
+  },
+  {
+    "id": "sa_183",
+    "pertanyaan": "Aku mengajarimu membaca, berhitung, dan berdiri di depan kelas. Siapakah aku?",
+    "jawaban": [
+      "guru",
+      "teacher",
+      "pengajar"
+    ],
+    "clue": "Pahlawan tanpa tanda jasa 👩‍🏫"
+  },
+  {
+    "id": "sa_184",
+    "pertanyaan": "Aku menerbangkan pesawat melintasi udara membawa penumpang. Siapakah aku?",
+    "jawaban": [
+      "pilot"
+    ],
+    "clue": "Berada di kokpit 🧑‍✈️"
+  },
+  {
+    "id": "sa_185",
+    "pertanyaan": "Aku meracik makanan enak di dapur restoran dengan topi tinggi putih. Siapakah aku?",
+    "jawaban": [
+      "koki",
+      "chef"
+    ],
+    "clue": "Pintar masak 🧑‍🍳"
+  },
+  {
+    "id": "sa_186",
+    "pertanyaan": "Aku menjaga negara, membawa senjata api, berseragam loreng hijau. Siapakah aku?",
+    "jawaban": [
+      "tentara",
+      "tni",
+      "soldier"
+    ],
+    "clue": "Prajurit tangguh 🪖"
+  },
+  {
+    "id": "sa_187",
+    "pertanyaan": "Aku membantu dokter merawat pasien dan menyuntik obat. Siapakah aku?",
+    "jawaban": [
+      "perawat",
+      "suster",
+      "nurse"
+    ],
+    "clue": "Ramah di rumah sakit 🧑‍⚕️"
+  },
+  {
+    "id": "sa_188",
+    "pertanyaan": "Aku pergi ke luar angkasa memakai baju pelindung tebal berseragam putih. Siapakah aku?",
+    "jawaban": [
+      "astronot",
+      "astronaut"
+    ],
+    "clue": "Melayang tanpa gravitasi 👩‍🚀"
+  },
+  {
+    "id": "sa_189",
+    "pertanyaan": "Aku menanam padi dan sayur di ladang atau sawah berlumpur. Siapakah aku?",
+    "jawaban": [
+      "petani",
+      "farmer"
+    ],
+    "clue": "Pakai caping 🧑‍🌾"
+  },
+  {
+    "id": "sa_190",
+    "pertanyaan": "Aku mencari ikan di laut luas menggunakan jaring dan perahu. Siapakah aku?",
+    "jawaban": [
+      "nelayan",
+      "fisherman"
+    ],
+    "clue": "Bekerja di lautan 🎣"
+  },
+  {
+    "id": "sa_191",
+    "pertanyaan": "Aku memadamkan api yang membakar gedung dan rumah. Siapakah aku?",
+    "jawaban": [
+      "pemadam kebakaran",
+      "pemadam",
+      "firefighter"
+    ],
+    "clue": "Punya selang panjang 🧑‍🚒"
+  },
+  {
+    "id": "sa_192",
+    "pertanyaan": "Aku mengemudikan kereta api mengantar ribuan orang. Siapakah aku?",
+    "jawaban": [
+      "masinis",
+      "machinist"
+    ],
+    "clue": "Berada di lokomotif 🚂"
+  },
+  {
+    "id": "sa_193",
+    "pertanyaan": "Aku mengendarai mobil menyusuri jalan mengantarmu ke alamat dengan argo berbayar. Siapakah aku?",
+    "jawaban": [
+      "sopir taksi",
+      "supir taksi",
+      "sopir"
+    ],
+    "clue": "Di balik kemudi 🚕"
+  },
+  {
+    "id": "sa_194",
+    "pertanyaan": "Aku merancang desain gambar bangunan yang akan dibuat menjadi gedung tinggi. Siapakah aku?",
+    "jawaban": [
+      "arsitek",
+      "architect"
+    ],
+    "clue": "Pandai menggambar 📐"
+  },
+  {
+    "id": "sa_195",
+    "pertanyaan": "Aku bernyanyi di atas panggung di depan banyak penggemar. Siapakah aku?",
+    "jawaban": [
+      "penyanyi",
+      "singer"
+    ],
+    "clue": "Pegang mic 🎤"
+  },
+  {
+    "id": "sa_196",
+    "pertanyaan": "Aku menari secara gemulai atau energetik mengikuti alunan musik. Siapakah aku?",
+    "jawaban": [
+      "penari",
+      "dancer"
+    ],
+    "clue": "Gerakannya indah 💃"
+  },
+  {
+    "id": "sa_197",
+    "pertanyaan": "Aku merangkai berita dan berbicara membacakannya di televisi. Siapakah aku?",
+    "jawaban": [
+      "pembawa berita",
+      "reporter",
+      "jurnalis"
+    ],
+    "clue": "Di studio TV 📺"
+  },
+  {
+    "id": "sa_198",
+    "pertanyaan": "Aku memotong rambutmu agar rapi kembali di salon atau barbershop. Siapakah aku?",
+    "jawaban": [
+      "tukang cukur",
+      "kapster",
+      "pemangkas rambut",
+      "barber"
+    ],
+    "clue": "Pegang gunting ✂️"
+  },
+  {
+    "id": "sa_199",
+    "pertanyaan": "Aku melayani kamu saat memesan dan membawakan makanan di restoran. Siapakah aku?",
+    "jawaban": [
+      "pelayan",
+      "waiter",
+      "waitress"
+    ],
+    "clue": "Mencatat pesanan 🍽️"
+  },
+  {
+    "id": "sa_200",
+    "pertanyaan": "Aku menjaga gigi tetap sehat, mencabut yang berlubang dengan bor. Siapakah aku?",
+    "jawaban": [
+      "dokter gigi",
+      "dentist"
+    ],
+    "clue": "Buka mulut lebar-lebar! 🦷"
+  },
+  {
+    "id": "sa_201",
+    "pertanyaan": "Aku nasi yang digoreng kecap, diberi telur dan kerupuk. Siapakah aku?",
+    "jawaban": [
+      "nasi goreng",
+      "nasgor",
+      "fried rice"
+    ],
+    "clue": "Makanan khas Indonesia 🍛"
+  },
+  {
+    "id": "sa_202",
+    "pertanyaan": "Aku bundar tipis berbalut saus tomat, keju leleh, dan topping daging dari Italia. Siapakah aku?",
+    "jawaban": [
+      "pizza"
+    ],
+    "clue": "Dipotong segitiga 🍕"
+  },
+  {
+    "id": "sa_203",
+    "pertanyaan": "Aku daging cincang bulat pipih, dijepit dua roti bundar dengan sayur selada. Siapakah aku?",
+    "jawaban": [
+      "burger",
+      "hamburger"
+    ],
+    "clue": "Sering ada kentang gorengnya 🍔"
+  },
+  {
+    "id": "sa_204",
+    "pertanyaan": "Aku panjang, kuning lentur seperti tali, direbus dengan kuah dan telur. Siapakah aku?",
+    "jawaban": [
+      "mie",
+      "mi",
+      "noodle"
+    ],
+    "clue": "Makanan instan favorit 🍜"
+  },
+  {
+    "id": "sa_205",
+    "pertanyaan": "Aku daging yang ditusuk batang lidi, dibakar, lalu disiram bumbu kacang. Siapakah aku?",
+    "jawaban": [
+      "sate",
+      "satay"
+    ],
+    "clue": "Dibakar dengan kipas 🍢"
+  },
+  {
+    "id": "sa_206",
+    "pertanyaan": "Aku bola daging panas yang disajikan dengan mie kuning dan kuah kaldu. Siapakah aku?",
+    "jawaban": [
+      "bakso",
+      "baso",
+      "meatball"
+    ],
+    "clue": "Digigit kenyal 🍲"
+  },
+  {
+    "id": "sa_207",
+    "pertanyaan": "Aku sup sayur asam pedas berisi kubis dan nangka, dari Sunda atau Jawa. Siapakah aku?",
+    "jawaban": [
+      "sayur asem"
+    ],
+    "clue": "Berwarna keruh menyegarkan 🥘"
+  },
+  {
+    "id": "sa_208",
+    "pertanyaan": "Aku coklat batangan, meleleh di mulut dan sangat manis. Siapakah aku?",
+    "jawaban": [
+      "coklat",
+      "cokelat",
+      "chocolate"
+    ],
+    "clue": "Sering jadi hadiah Valentine 🍫"
+  },
+  {
+    "id": "sa_209",
+    "pertanyaan": "Aku manis dingin berduri lembut, sering dicetak stik dan aneka warna. Siapakah aku?",
+    "jawaban": [
+      "es krim",
+      "ice cream"
+    ],
+    "clue": "Cepat meleleh 🍦"
+  },
+  {
+    "id": "sa_210",
+    "pertanyaan": "Aku minuman hitam berkafein, pahit, diseduh untuk menahan kantuk. Siapakah aku?",
+    "jawaban": [
+      "kopi",
+      "coffee"
+    ],
+    "clue": "Minuman pagi orang tua ☕"
+  },
+  {
+    "id": "sa_211",
+    "pertanyaan": "Aku minuman putih sehat bergizi tinggi, diperas dari hewan sapi. Siapakah aku?",
+    "jawaban": [
+      "susu",
+      "milk"
+    ],
+    "clue": "Baik untuk tulang 🥛"
+  },
+  {
+    "id": "sa_212",
+    "pertanyaan": "Aku minuman berwarna daun, diseduh panas atau es dengan rasa manis sepet. Siapakah aku?",
+    "jawaban": [
+      "teh",
+      "es teh",
+      "tea"
+    ],
+    "clue": "Teman nongkrong 🍵"
+  },
+  {
+    "id": "sa_213",
+    "pertanyaan": "Aku cairan kental lengket yang sangat manis, dihasilkan dari lebah. Siapakah aku?",
+    "jawaban": [
+      "madu",
+      "honey"
+    ],
+    "clue": "Obat alami 🍯"
+  },
+  {
+    "id": "sa_214",
+    "pertanyaan": "Aku adonan bundar bolong di tengah, digoreng, dan diberi taburan meises atau gula. Siapakah aku?",
+    "jawaban": [
+      "donat",
+      "donut",
+      "doughnut"
+    ],
+    "clue": "Bentuk huruf O 🍩"
+  },
+  {
+    "id": "sa_215",
+    "pertanyaan": "Aku renyah digoreng tipis dari kentang putih atau singkong. Siapakah aku?",
+    "jawaban": [
+      "keripik",
+      "snack",
+      "chips"
+    ],
+    "clue": "Cemilan garing 🥔"
+  },
+  {
+    "id": "sa_216",
+    "pertanyaan": "Aku keju lengket panjang yang mulur jika ditarik panas-panas dari pizza. Siapakah aku?",
+    "jawaban": [
+      "keju mozzarella",
+      "mozzarella",
+      "keju"
+    ],
+    "clue": "Khas Italia 🧀"
+  },
+  {
+    "id": "sa_217",
+    "pertanyaan": "Aku terbuat dari kedelai putih difermentasi, digoreng kotak-kotak untuk lauk sehari-hari. Siapakah aku?",
+    "jawaban": [
+      "tempe",
+      "tahu"
+    ],
+    "clue": "Sahabat tahu 🧈"
+  },
+  {
+    "id": "sa_218",
+    "pertanyaan": "Aku buah kecil digulung dengan nasi putih dan rumput laut, khas Jepang. Siapakah aku?",
+    "jawaban": [
+      "sushi"
+    ],
+    "clue": "Pakai kecap asin 🍣"
+  },
+  {
+    "id": "sa_219",
+    "pertanyaan": "Aku daging sapi kotak rendaman bumbu santan padang pedas yang dimasak berjam-jam. Siapakah aku?",
+    "jawaban": [
+      "rendang"
+    ],
+    "clue": "Makanan seenak dunia 🥩"
+  },
+  {
+    "id": "sa_220",
+    "pertanyaan": "Aku tepung terigu dipanggang di loyang, manis mengembang, sering dipotong saat ulang tahun. Siapakah aku?",
+    "jawaban": [
+      "kue",
+      "kue ulang tahun",
+      "cake",
+      "bolu"
+    ],
+    "clue": "Ada lilinnya 🎂"
+  }
+]

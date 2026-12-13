@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "tc_001",
+    "question": "Apa ibukota Indonesia?",
+    "options": {
+      "A": "Jakarta",
+      "B": "Bandung",
+      "C": "Surabaya",
+      "D": "Medan"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_002",
+    "question": "Siapa penemu bola lampu?",
+    "options": {
+      "A": "Nikola Tesla",
+      "B": "Thomas Edison",
+      "C": "Albert Einstein",
+      "D": "Isaac Newton"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_003",
+    "question": "Planet terbesar di tata surya kita adalah?",
+    "options": {
+      "A": "Saturnus",
+      "B": "Neptunus",
+      "C": "Jupiter",
+      "D": "Uranus"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_004",
+    "question": "Hewan apa yang dikenal sebagai mamalia terbesar di dunia?",
+    "options": {
+      "A": "Gajah Afrika",
+      "B": "Paus Biru",
+      "C": "Jerapah",
+      "D": "Hiu Paus"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_005",
+    "question": "Berapa jumlah provinsi di Indonesia saat ini (2024)?",
+    "options": {
+      "A": "34",
+      "B": "36",
+      "C": "38",
+      "D": "40"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_006",
+    "question": "Benua terbesar di dunia adalah?",
+    "options": {
+      "A": "Afrika",
+      "B": "Eropa",
+      "C": "Asia",
+      "D": "Amerika Utara"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_007",
+    "question": "Negara mana yang memiliki julukan Negeri Matahari Terbit?",
+    "options": {
+      "A": "Tiongkok",
+      "B": "Korea Selatan",
+      "C": "Jepang",
+      "D": "Thailand"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_008",
+    "question": "Gunung tertinggi di dunia adalah?",
+    "options": {
+      "A": "Gunung Kilimanjaro",
+      "B": "Gunung Everest",
+      "C": "Gunung Fuji",
+      "D": "Gunung Elbrus"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_009",
+    "question": "Sungai terpanjang di dunia adalah?",
+    "options": {
+      "A": "Sungai Amazon",
+      "B": "Sungai Nil",
+      "C": "Sungai Yangtze",
+      "D": "Sungai Mississippi"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_010",
+    "question": "Siapa presiden pertama Indonesia?",
+    "options": {
+      "A": "Soeharto",
+      "B": "B.J. Habibie",
+      "C": "Megawati",
+      "D": "Soekarno"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_011",
+    "question": "Candi Borobudur terletak di provinsi?",
+    "options": {
+      "A": "Jawa Tengah",
+      "B": "DI Yogyakarta",
+      "C": "Jawa Timur",
+      "D": "Bali"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_012",
+    "question": "Tahun berapa Indonesia merdeka?",
+    "options": {
+      "A": "1943",
+      "B": "1944",
+      "C": "1945",
+      "D": "1946"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_013",
+    "question": "Negara terkecil di dunia adalah?",
+    "options": {
+      "A": "Monako",
+      "B": "Vatikan",
+      "C": "San Marino",
+      "D": "Nauru"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_014",
+    "question": "Mata uang negara Jepang adalah?",
+    "options": {
+      "A": "Yuan",
+      "B": "Won",
+      "C": "Yen",
+      "D": "Baht"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_015",
+    "question": "Gurun terluas di dunia adalah?",
+    "options": {
+      "A": "Gurun Gobi",
+      "B": "Gurun Kalahari",
+      "C": "Gurun Sahara",
+      "D": "Gurun Atacama"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_016",
+    "question": "Pencipta lagu Indonesia Raya adalah?",
+    "options": {
+      "A": "Ismail Marzuki",
+      "B": "W.R. Supratman",
+      "C": "Ibu Sud",
+      "D": "Kusumbini"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_017",
+    "question": "Kerajaan Hindu tertua di Indonesia adalah?",
+    "options": {
+      "A": "Tarumanegara",
+      "B": "Majapahit",
+      "C": "Kutai",
+      "D": "Sriwijaya"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_018",
+    "question": "Ibukota negara Australia adalah?",
+    "options": {
+      "A": "Sydney",
+      "B": "Melbourne",
+      "C": "Canberra",
+      "D": "Perth"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_019",
+    "question": "Samudra terluas di dunia adalah?",
+    "options": {
+      "A": "Samudra Hindia",
+      "B": "Samudra Atlantik",
+      "C": "Samudra Arktik",
+      "D": "Samudra Pasifik"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_020",
+    "question": "Menara Eiffel terletak di kota?",
+    "options": {
+      "A": "London",
+      "B": "Berlin",
+      "C": "Roma",
+      "D": "Paris"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_021",
+    "question": "Pulau terbesar di Indonesia adalah?",
+    "options": {
+      "A": "Jawa",
+      "B": "Sumatera",
+      "C": "Kalimantan",
+      "D": "Papua"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_022",
+    "question": "Perang Dunia II berakhir pada tahun?",
+    "options": {
+      "A": "1940",
+      "B": "1943",
+      "C": "1945",
+      "D": "1950"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_023",
+    "question": "Patung Liberty merupakan hadiah dari negara?",
+    "options": {
+      "A": "Inggris",
+      "B": "Prancis",
+      "C": "Spanyol",
+      "D": "Jerman"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_024",
+    "question": "Benua yang tidak memiliki gurun adalah?",
+    "options": {
+      "A": "Eropa",
+      "B": "Australia",
+      "C": "Amerika Selatan",
+      "D": "Antartika"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_025",
+    "question": "Siapakah penemu benua Amerika?",
+    "options": {
+      "A": "James Cook",
+      "B": "Vasco da Gama",
+      "C": "Christopher Columbus",
+      "D": "Ferdinand Magellan"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_026",
+    "question": "Simbol kimia untuk air adalah?",
+    "options": {
+      "A": "O2",
+      "B": "H2O",
+      "C": "CO2",
+      "D": "NaCl"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_027",
+    "question": "Pusat dari tata surya kita adalah?",
+    "options": {
+      "A": "Bumi",
+      "B": "Bulan",
+      "C": "Matahari",
+      "D": "Jupiter"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_028",
+    "question": "Hewan tercepat di darat adalah?",
+    "options": {
+      "A": "Singa",
+      "B": "Cheetah",
+      "C": "Kuda",
+      "D": "Leopard"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_029",
+    "question": "Zat hijau daun pada tumbuhan disebut?",
+    "options": {
+      "A": "Kloroplas",
+      "B": "Klorofil",
+      "C": "Kromosom",
+      "D": "Kambium"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_030",
+    "question": "Tulang terbesar pada tubuh manusia adalah?",
+    "options": {
+      "A": "Tulang kering",
+      "B": "Tulang paha",
+      "C": "Tulang punggung",
+      "D": "Tulang lengan"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_031",
+    "question": "Ilmu yang mempelajari bintang dan planet adalah?",
+    "options": {
+      "A": "Biologi",
+      "B": "Geologi",
+      "C": "Astronomi",
+      "D": "Astrologi"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_032",
+    "question": "Gas yang paling banyak di atmosfer bumi adalah?",
+    "options": {
+      "A": "Oksigen",
+      "B": "Karbondioksida",
+      "C": "Nitrogen",
+      "D": "Hidrogen"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_033",
+    "question": "Burung yang tidak bisa terbang tetapi bisa berenang adalah?",
+    "options": {
+      "A": "Burung unta",
+      "B": "Kiwi",
+      "C": "Penguin",
+      "D": "Flamingo"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_034",
+    "question": "Air membeku pada suhu (Celcius)?",
+    "options": {
+      "A": "0 derajat",
+      "B": "10 derajat",
+      "C": "-10 derajat",
+      "D": "100 derajat"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_035",
+    "question": "Hewan yang bisa merubah warna kulitnya adalah?",
+    "options": {
+      "A": "Bunglon",
+      "B": "Iguana",
+      "C": "Tokek",
+      "D": "Ular"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_036",
+    "question": "Berapa jumlah kaki pada laba-laba?",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_037",
+    "question": "Logam yang berwujud cair pada suhu ruang adalah?",
+    "options": {
+      "A": "Emas",
+      "B": "Raksa",
+      "C": "Besi",
+      "D": "Perak"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_038",
+    "question": "Gigi yang berfungsi untuk mengoyak makanan adalah?",
+    "options": {
+      "A": "Gigi seri",
+      "B": "Gigi geraham",
+      "C": "Gigi taring",
+      "D": "Gigi bungsu"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_039",
+    "question": "Vitamin yang banyak terdapat pada buah jeruk adalah?",
+    "options": {
+      "A": "Vitamin A",
+      "B": "Vitamin B",
+      "C": "Vitamin C",
+      "D": "Vitamin D"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_040",
+    "question": "Organ tubuh manusia yang berfungsi memompa darah adalah?",
+    "options": {
+      "A": "Paru-paru",
+      "B": "Ginjal",
+      "C": "Hati",
+      "D": "Jantung"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_041",
+    "question": "Planet yang memiliki cincin paling jelas adalah?",
+    "options": {
+      "A": "Jupiter",
+      "B": "Uranus",
+      "C": "Saturnus",
+      "D": "Neptunus"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_042",
+    "question": "Berapa jumlah kromosom pada sel manusia normal?",
+    "options": {
+      "A": "42",
+      "B": "44",
+      "C": "46",
+      "D": "48"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_043",
+    "question": "Satuan tegangan listrik adalah?",
+    "options": {
+      "A": "Ampere",
+      "B": "Watt",
+      "C": "Volt",
+      "D": "Ohm"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_044",
+    "question": "Mamalia yang bisa terbang adalah?",
+    "options": {
+      "A": "Kelelawar",
+      "B": "Burung Hantu",
+      "C": "Tupai terbang",
+      "D": "Gagak"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_045",
+    "question": "Proses ulat menjadi kupu-kupu disebut?",
+    "options": {
+      "A": "Fotosintesis",
+      "B": "Metamorfosis",
+      "C": "Ekskresi",
+      "D": "Respirasi"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_046",
+    "question": "Berapa jumlah pemain dalam satu tim sepak bola?",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_047",
+    "question": "Siapa pencipta karakter Mickey Mouse?",
+    "options": {
+      "A": "Stan Lee",
+      "B": "Walt Disney",
+      "C": "Hayao Miyazaki",
+      "D": "Matt Groening"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_048",
+    "question": "Film dengan pendapatan tertinggi sepanjang masa (hingga 2023) adalah?",
+    "options": {
+      "A": "Titanic",
+      "B": "Avatar",
+      "C": "Avengers: Endgame",
+      "D": "Star Wars"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_049",
+    "question": "Piala Dunia FIFA diadakan setiap berapa tahun?",
+    "options": {
+      "A": "2 Tahun",
+      "B": "3 Tahun",
+      "C": "4 Tahun",
+      "D": "5 Tahun"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_050",
+    "question": "Siapa penyanyi yang dijuluki 'King of Pop'?",
+    "options": {
+      "A": "Elvis Presley",
+      "B": "Michael Jackson",
+      "C": "Freddie Mercury",
+      "D": "Prince"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_051",
+    "question": "Olahraga yang menggunakan shuttlecock adalah?",
+    "options": {
+      "A": "Tenis",
+      "B": "Pingpong",
+      "C": "Bulu Tangkis",
+      "D": "Squash"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_052",
+    "question": "Apa nama sekolah sihir di film Harry Potter?",
+    "options": {
+      "A": "Hogwarts",
+      "B": "Ilvermorny",
+      "C": "Durmstrang",
+      "D": "Beauxbatons"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_053",
+    "question": "Lukisan Mona Lisa dibuat oleh?",
+    "options": {
+      "A": "Vincent van Gogh",
+      "B": "Pablo Picasso",
+      "C": "Leonardo da Vinci",
+      "D": "Claude Monet"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_054",
+    "question": "Game balok susun legendaris dari Rusia disebut?",
+    "options": {
+      "A": "Minecraft",
+      "B": "Pac-Man",
+      "C": "Tetris",
+      "D": "Pong"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_055",
+    "question": "Grup band legendaris The Beatles berasal dari kota?",
+    "options": {
+      "A": "London",
+      "B": "Manchester",
+      "C": "Liverpool",
+      "D": "Birmingham"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_056",
+    "question": "Berapa banyak bidak yang dimiliki setiap pemain di awal permainan catur?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_057",
+    "question": "Seni melipat kertas dari Jepang disebut?",
+    "options": {
+      "A": "Ikebana",
+      "B": "Origami",
+      "C": "Bonsai",
+      "D": "Shodo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_058",
+    "question": "Tari Kecak berasal dari daerah?",
+    "options": {
+      "A": "Sumatera Barat",
+      "B": "Bali",
+      "C": "Jawa Timur",
+      "D": "Kalimantan"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_059",
+    "question": "Siapa superhero Marvel yang menggunakan palu Mjolnir?",
+    "options": {
+      "A": "Iron Man",
+      "B": "Captain America",
+      "C": "Hulk",
+      "D": "Thor"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_060",
+    "question": "Warna sabuk tertinggi dalam olahraga Karate adalah?",
+    "options": {
+      "A": "Coklat",
+      "B": "Hitam",
+      "C": "Merah",
+      "D": "Putih"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_061",
+    "question": "Penghargaan tertinggi dalam industri perfilman Hollywood adalah?",
+    "options": {
+      "A": "Grammy",
+      "B": "Emmy",
+      "C": "Oscar",
+      "D": "Tony"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_062",
+    "question": "Karakter utama dalam game The Legend of Zelda adalah?",
+    "options": {
+      "A": "Zelda",
+      "B": "Link",
+      "C": "Ganon",
+      "D": "Mario"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_063",
+    "question": "Alat musik angklung terbuat dari?",
+    "options": {
+      "A": "Kayu",
+      "B": "Besi",
+      "C": "Bambu",
+      "D": "Plastik"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_064",
+    "question": "Siapa petinju legendaris dengan julukan 'The Greatest'?",
+    "options": {
+      "A": "Mike Tyson",
+      "B": "Muhammad Ali",
+      "C": "Floyd Mayweather",
+      "D": "Manny Pacquiao"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_065",
+    "question": "Anime tentang ninja dari desa Konoha adalah?",
+    "options": {
+      "A": "One Piece",
+      "B": "Bleach",
+      "C": "Dragon Ball",
+      "D": "Naruto"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_066",
+    "question": "Siapa pendiri perusahaan Microsoft?",
+    "options": {
+      "A": "Steve Jobs",
+      "B": "Mark Zuckerberg",
+      "C": "Bill Gates",
+      "D": "Elon Musk"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_067",
+    "question": "Apa kepanjangan dari WWW dalam alamat website?",
+    "options": {
+      "A": "World Wide Web",
+      "B": "World Web Wide",
+      "C": "Wide World Web",
+      "D": "Web World Wide"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_068",
+    "question": "Berapa jumlah huruf dalam alfabet bahasa Indonesia?",
+    "options": {
+      "A": "24",
+      "B": "25",
+      "C": "26",
+      "D": "27"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_069",
+    "question": "Bahasa pemrograman yang logonya berupa ular adalah?",
+    "options": {
+      "A": "Java",
+      "B": "C++",
+      "C": "Python",
+      "D": "Ruby"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_070",
+    "question": "Benda yang digunakan untuk mengukur suhu adalah?",
+    "options": {
+      "A": "Barometer",
+      "B": "Termometer",
+      "C": "Anemometer",
+      "D": "Dinamometer"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_071",
+    "question": "Platform berbagi video terbesar milik Google adalah?",
+    "options": {
+      "A": "TikTok",
+      "B": "Instagram",
+      "C": "Vimeo",
+      "D": "YouTube"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_072",
+    "question": "Sistem operasi komputer open source yang populer dengan maskot penguin adalah?",
+    "options": {
+      "A": "Windows",
+      "B": "MacOS",
+      "C": "Linux",
+      "D": "Android"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_073",
+    "question": "Apa warna bendera negara Indonesia?",
+    "options": {
+      "A": "Merah Putih",
+      "B": "Putih Merah",
+      "C": "Merah Biru",
+      "D": "Merah Putih Biru"
+    },
+    "correct": "A"
+  },
+  {
+    "id": "tc_074",
+    "question": "Tahun berapa manusia pertama kali mendarat di bulan?",
+    "options": {
+      "A": "1965",
+      "B": "1969",
+      "C": "1971",
+      "D": "1975"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_075",
+    "question": "Alat pencetak dokumen dari komputer ke kertas disebut?",
+    "options": {
+      "A": "Scanner",
+      "B": "Monitor",
+      "C": "Printer",
+      "D": "Proyektor"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_076",
+    "question": "Makanan khas Italia yang berbentuk bundar pipih dengan topping adalah?",
+    "options": {
+      "A": "Spaghetti",
+      "B": "Lasagna",
+      "C": "Pizza",
+      "D": "Risotto"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_077",
+    "question": "Berapa bulan yang memiliki tepat 30 hari?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_078",
+    "question": "Arah mata angin yang terbitnya matahari adalah?",
+    "options": {
+      "A": "Utara",
+      "B": "Selatan",
+      "C": "Barat",
+      "D": "Timur"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_079",
+    "question": "Panca indera manusia yang berfungsi untuk mengecap adalah?",
+    "options": {
+      "A": "Mata",
+      "B": "Telinga",
+      "C": "Hidung",
+      "D": "Lidah"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_080",
+    "question": "Binatang yang suka makan bambu dan berasal dari Tiongkok adalah?",
+    "options": {
+      "A": "Koala",
+      "B": "Panda",
+      "C": "Beruang Madu",
+      "D": "Kungkang"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_081",
+    "question": "Singkatan dari Perserikatan Bangsa-Bangsa dalam bahasa Inggris adalah?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "UN",
+      "D": "NATO"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_082",
+    "question": "Serangga penghasil madu adalah?",
+    "options": {
+      "A": "Semut",
+      "B": "Lebah",
+      "C": "Kupu-kupu",
+      "D": "Laba-laba"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_083",
+    "question": "Berapa hasil dari 8 x 7?",
+    "options": {
+      "A": "54",
+      "B": "56",
+      "C": "64",
+      "D": "66"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_084",
+    "question": "Rasa air laut adalah?",
+    "options": {
+      "A": "Manis",
+      "B": "Asam",
+      "C": "Asin",
+      "D": "Pahit"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_085",
+    "question": "Siapa penemu telepon?",
+    "options": {
+      "A": "Thomas Edison",
+      "B": "Alexander Graham Bell",
+      "C": "Guglielmo Marconi",
+      "D": "Nikola Tesla"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_086",
+    "question": "Kertas pertama kali ditemukan di negara mana?",
+    "options": {
+      "A": "Mesir",
+      "B": "Yunani",
+      "C": "India",
+      "D": "Tiongkok"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_087",
+    "question": "Berapa sisi yang dimiliki oleh sebuah kubus?",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_088",
+    "question": "Aplikasi pesan singkat hijau berlambang gagang telepon adalah?",
+    "options": {
+      "A": "Telegram",
+      "B": "Line",
+      "C": "WeChat",
+      "D": "WhatsApp"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_089",
+    "question": "Benua terkecil di dunia adalah?",
+    "options": {
+      "A": "Eropa",
+      "B": "Australia",
+      "C": "Antartika",
+      "D": "Amerika Selatan"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_090",
+    "question": "Sayuran kesukaan Bugs Bunny adalah?",
+    "options": {
+      "A": "Lobak",
+      "B": "Wortel",
+      "C": "Bayam",
+      "D": "Kubis"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_091",
+    "question": "Ruangan tempat memasak di rumah disebut?",
+    "options": {
+      "A": "Kamar",
+      "B": "Ruang Tamu",
+      "C": "Dapur",
+      "D": "Gudang"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_092",
+    "question": "Warna pelangi setelah warna merah adalah?",
+    "options": {
+      "A": "Kuning",
+      "B": "Jingga (Orange)",
+      "C": "Hijau",
+      "D": "Biru"
+    },
+    "correct": "B"
+  },
+  {
+    "id": "tc_093",
+    "question": "Buah yang jika dipotong berbentuk bintang adalah?",
+    "options": {
+      "A": "Apel",
+      "B": "Nanas",
+      "C": "Belimbing",
+      "D": "Semangka"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_094",
+    "question": "Perusahaan teknologi yang memiliki logo buah apel digigit adalah?",
+    "options": {
+      "A": "Microsoft",
+      "B": "Samsung",
+      "C": "Apple",
+      "D": "Nokia"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_095",
+    "question": "Alat transportasi yang berjalan di atas rel adalah?",
+    "options": {
+      "A": "Mobil",
+      "B": "Kapal",
+      "C": "Kereta Api",
+      "D": "Pesawat"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_096",
+    "question": "Apa warna campuran dari biru dan kuning?",
+    "options": {
+      "A": "Ungu",
+      "B": "Merah",
+      "C": "Hijau",
+      "D": "Coklat"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_097",
+    "question": "Makanan pokok mayoritas masyarakat Indonesia adalah?",
+    "options": {
+      "A": "Gandum",
+      "B": "Jagung",
+      "C": "Sagu",
+      "D": "Nasi"
+    },
+    "correct": "D"
+  },
+  {
+    "id": "tc_098",
+    "question": "Bagian kendaraan yang digunakan untuk menghentikan laju adalah?",
+    "options": {
+      "A": "Gas",
+      "B": "Kopling",
+      "C": "Rem",
+      "D": "Setir"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_099",
+    "question": "Benda langit yang mengelilingi bumi adalah?",
+    "options": {
+      "A": "Matahari",
+      "B": "Mars",
+      "C": "Bulan",
+      "D": "Bintang"
+    },
+    "correct": "C"
+  },
+  {
+    "id": "tc_100",
+    "question": "Profesi orang yang menerbangkan pesawat terbang disebut?",
+    "options": {
+      "A": "Masinis",
+      "B": "Nakhoda",
+      "C": "Sopir",
+      "D": "Pilot"
+    },
+    "correct": "D"
+  }
+]

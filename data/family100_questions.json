@@ -1,0 +1,1773 @@
+[
+  {
+    "question": "Apa yang dilakukan orang saat baru bangun tidur?",
+    "answers": [
+      {"text": "Cek HP", "points": 45},
+      {"text": "Mandi", "points": 25},
+      {"text": "Minum air", "points": 15},
+      {"text": "Sarapan", "points": 10},
+      {"text": "Berdoa", "points": 5}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering dicari saat mau keluar rumah?",
+    "answers": [
+      {"text": "Kunci", "points": 40},
+      {"text": "Dompet", "points": 25},
+      {"text": "HP", "points": 20},
+      {"text": "Helm", "points": 10},
+      {"text": "Masker", "points": 5}
+    ]
+  },
+  {
+    "question": "Kegiatan apa yang dilakukan di mall selain belanja?",
+    "answers": [
+      {"text": "Nonton bioskop", "points": 45},
+      {"text": "Makan", "points": 30},
+      {"text": "Jalan-jalan", "points": 15},
+      {"text": "Main game", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang biasa dibawa saat pergi piknik?",
+    "answers": [
+      {"text": "Makanan", "points": 40},
+      {"text": "Tikar", "points": 30},
+      {"text": "Minuman", "points": 20},
+      {"text": "Kamera", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang terlambat masuk kerja?",
+    "answers": [
+      {"text": "Macet", "points": 50},
+      {"text": "Bangun kesiangan", "points": 25},
+      {"text": "Hujan", "points": 15},
+      {"text": "Kendaraan mogok", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang ada di dalam tas wanita?",
+    "answers": [
+      {"text": "Lipstik", "points": 35},
+      {"text": "Cermin", "points": 25},
+      {"text": "Sisir", "points": 20},
+      {"text": "Parfum", "points": 15},
+      {"text": "Tisu", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang saat merasa bosan?",
+    "answers": [
+      {"text": "Main HP", "points": 40},
+      {"text": "Tidur", "points": 30},
+      {"text": "Ngemil", "points": 20},
+      {"text": "Nonton TV", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering dipinjam teman tapi jarang dikembalikan?",
+    "answers": [
+      {"text": "Pulpen", "points": 45},
+      {"text": "Korek api", "points": 25},
+      {"text": "Uang", "points": 20},
+      {"text": "Casan HP", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dipersiapkan orang sebelum tidur?",
+    "answers": [
+      {"text": "Cuci muka", "points": 35},
+      {"text": "Sikat gigi", "points": 30},
+      {"text": "Ganti baju", "points": 20},
+      {"text": "Matikan lampu", "points": 15}
+    ]
+  },
+  {
+    "question": "Dimana orang biasanya menyimpan uang?",
+    "answers": [
+      {"text": "Dompet", "points": 50},
+      {"text": "Bank", "points": 30},
+      {"text": "Lemari", "points": 10},
+      {"text": "Bawah kasur", "points": 10}
+    ]
+  },
+  {
+    "question": "Hadiah apa yang sering diberikan saat ulang tahun anak kecil?",
+    "answers": [
+      {"text": "Mainan", "points": 45},
+      {"text": "Baju", "points": 25},
+      {"text": "Uang", "points": 20},
+      {"text": "Kue", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan saat mati lampu?",
+    "answers": [
+      {"text": "Nyalakan lilin", "points": 40},
+      {"text": "Cari senter", "points": 30},
+      {"text": "Main HP", "points": 20},
+      {"text": "Tidur", "points": 10}
+    ]
+  },
+  {
+    "question": "Makanan apa yang sering dimakan saat hujan?",
+    "answers": [
+      {"text": "Mie instan", "points": 45},
+      {"text": "Bakso", "points": 35},
+      {"text": "Gorengan", "points": 15},
+      {"text": "Soto", "points": 5}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di atas meja makan?",
+    "answers": [
+      {"text": "Sendok", "points": 35},
+      {"text": "Piring", "points": 30},
+      {"text": "Gelas", "points": 20},
+      {"text": "Serbet", "points": 10},
+      {"text": "Tisu", "points": 5}
+    ]
+  },
+  {
+    "question": "Siapa orang yang paling sering dihubungi lewat HP?",
+    "answers": [
+      {"text": "Pacar", "points": 40},
+      {"text": "Ibu", "points": 30},
+      {"text": "Teman", "points": 20},
+      {"text": "Ayah", "points": 10}
+    ]
+  },
+  {
+    "question": "Kendaraan apa yang paling banyak di jalan raya?",
+    "answers": [
+      {"text": "Motor", "points": 50},
+      {"text": "Mobil", "points": 30},
+      {"text": "Bus", "points": 10},
+      {"text": "Truk", "points": 10}
+    ]
+  },
+  {
+    "question": "Tempat apa yang paling ramai dikunjungi saat hari libur?",
+    "answers": [
+      {"text": "Pantai", "points": 40},
+      {"text": "Mall", "points": 30},
+      {"text": "Taman", "points": 20},
+      {"text": "Puncak", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika HP jatuh ke air?",
+    "answers": [
+      {"text": "Matikan segera", "points": 40},
+      {"text": "Masukkan ke beras", "points": 30},
+      {"text": "Lap kering", "points": 20},
+      {"text": "Bawa ke servis", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang selalu dibawa saat hujan?",
+    "answers": [
+      {"text": "Payung", "points": 50},
+      {"text": "Jas hujan", "points": 35},
+      {"text": "Jaket", "points": 10},
+      {"text": "Sandal", "points": 5}
+    ]
+  },
+  {
+    "question": "Siapa yang biasanya menyuruh kita mandi?",
+    "answers": [
+      {"text": "Ibu", "points": 50},
+      {"text": "Ayah", "points": 20},
+      {"text": "Istri", "points": 20},
+      {"text": "Pacar", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di ruang tamu?",
+    "answers": [
+      {"text": "Sofa", "points": 40},
+      {"text": "Meja", "points": 30},
+      {"text": "TV", "points": 15},
+      {"text": "Karpet", "points": 10},
+      {"text": "Hiasan dinding", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang di pagi hari?",
+    "answers": [
+      {"text": "Olahraga", "points": 35},
+      {"text": "Berangkat kerja", "points": 30},
+      {"text": "Masak", "points": 20},
+      {"text": "Menyapu", "points": 15}
+    ]
+  },
+  {
+    "question": "Minuman apa yang enak diminum saat dingin?",
+    "answers": [
+      {"text": "Es teh", "points": 40},
+      {"text": "Kopi", "points": 30},
+      {"text": "Susu hangat", "points": 20},
+      {"text": "Wedang jahe", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam lemari es?",
+    "answers": [
+      {"text": "Minuman", "points": 35},
+      {"text": "Buah", "points": 25},
+      {"text": "Sayur", "points": 20},
+      {"text": "Telur", "points": 15},
+      {"text": "Daging", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang bikin orang senang?",
+    "answers": [
+      {"text": "Dapat uang", "points": 50},
+      {"text": "Liburan", "points": 25},
+      {"text": "Makan enak", "points": 15},
+      {"text": "Pujian", "points": 10}
+    ]
+  },
+  {
+    "question": "Peralatan mandi apa yang paling cepat habis?",
+    "answers": [
+      {"text": "Sabun", "points": 40},
+      {"text": "Pasta gigi", "points": 35},
+      {"text": "Sampo", "points": 25}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan saat lapar tapi malas masak?",
+    "answers": [
+      {"text": "Pesan online", "points": 50},
+      {"text": "Makan mie instan", "points": 30},
+      {"text": "Pergi ke warung", "points": 20}
+    ]
+  },
+  {
+    "question": "Bagian tubuh mana yang paling sering pegal?",
+    "answers": [
+      {"text": "Punggung", "points": 40},
+      {"text": "Leher", "points": 30},
+      {"text": "Kaki", "points": 20},
+      {"text": "Bahu", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering lupa ditaruh dimana?",
+    "answers": [
+      {"text": "Kacamata", "points": 40},
+      {"text": "Gunting kuku", "points": 25},
+      {"text": "Remote AC", "points": 20},
+      {"text": "Casan", "points": 15}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang saat merasa gerah?",
+    "answers": [
+      {"text": "Nyalakan AC", "points": 45},
+      {"text": "Pakai kipas angin", "points": 35},
+      {"text": "Mandi", "points": 15},
+      {"text": "Minum es", "points": 5}
+    ]
+  },
+  {
+    "question": "Siapa pahlawan di mata anak-anak?",
+    "answers": [
+      {"text": "Ayah", "points": 45},
+      {"text": "Ibu", "points": 30},
+      {"text": "Spiderman", "points": 15},
+      {"text": "Batman", "points": 10}
+    ]
+  },
+  {
+    "question": "Hewan apa yang sering dijadikan peliharaan?",
+    "answers": [
+      {"text": "Kucing", "points": 50},
+      {"text": "Anjing", "points": 30},
+      {"text": "Ikan", "points": 15},
+      {"text": "Burung", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang dibawa orang saat mendaki gunung?",
+    "answers": [
+      {"text": "Tas carrier", "points": 40},
+      {"text": "Sepatu gunung", "points": 30},
+      {"text": "Tenda", "points": 20},
+      {"text": "Senter", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang dibeli saat gajian?",
+    "answers": [
+      {"text": "Baju baru", "points": 40},
+      {"text": "Makanan enak", "points": 30},
+      {"text": "Skincare", "points": 20},
+      {"text": "Bayar cicilan", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam dompet pria?",
+    "answers": [
+      {"text": "KTP", "points": 35},
+      {"text": "SIM", "points": 30},
+      {"text": "Uang", "points": 20},
+      {"text": "STNK", "points": 10},
+      {"text": "Kartu ATM", "points": 5}
+    ]
+  },
+  {
+    "question": "Tempat apa yang biasanya ada hantunya di film?",
+    "answers": [
+      {"text": "Rumah tua", "points": 45},
+      {"text": "Kuburan", "points": 35},
+      {"text": "Sekolah", "points": 15},
+      {"text": "Hutan", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang sering dibicarakan ibu-ibu saat kumpul?",
+    "answers": [
+      {"text": "Gosip", "points": 40},
+      {"text": "Anak", "points": 30},
+      {"text": "Masakan", "points": 20},
+      {"text": "Harga sembako", "points": 10}
+    ]
+  },
+  {
+    "question": "Minuman apa yang sering dipesan di warung kopi?",
+    "answers": [
+      {"text": "Kopi hitam", "points": 40},
+      {"text": "Es teh", "points": 30},
+      {"text": "Kopi susu", "points": 20},
+      {"text": "STMJ", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika kedinginan?",
+    "answers": [
+      {"text": "Pakai jaket", "points": 45},
+      {"text": "Pakai selimut", "points": 35},
+      {"text": "Minum hangat", "points": 20}
+    ]
+  },
+  {
+    "question": "Barang apa yang wajib ada di meja kerja?",
+    "answers": [
+      {"text": "Laptop", "points": 40},
+      {"text": "Air minum", "points": 30},
+      {"text": "Buku catatan", "points": 20},
+      {"text": "Pulpen", "points": 10}
+    ]
+  },
+  {
+    "question": "Kenapa orang menangis?",
+    "answers": [
+      {"text": "Sedih", "points": 40},
+      {"text": "Terharu", "points": 30},
+      {"text": "Sakit", "points": 20},
+      {"text": "Marah", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering pecah di dapur?",
+    "answers": [
+      {"text": "Gelas", "points": 45},
+      {"text": "Piring", "points": 35},
+      {"text": "Mangkuk", "points": 20}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang mencari barang hilang?",
+    "answers": [
+      {"text": "Kolong tempat tidur", "points": 40},
+      {"text": "Lemari", "points": 30},
+      {"text": "Saku baju", "points": 20},
+      {"text": "Meja", "points": 10}
+    ]
+  },
+  {
+    "question": "Pekerjaan apa yang butuh seragam?",
+    "answers": [
+      {"text": "Polisi", "points": 40},
+      {"text": "Dokter", "points": 30},
+      {"text": "Pilot", "points": 20},
+      {"text": "Satpam", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan saat sedang menunggu bus?",
+    "answers": [
+      {"text": "Main HP", "points": 50},
+      {"text": "Duduk", "points": 30},
+      {"text": "Melamun", "points": 20}
+    ]
+  },
+  {
+    "question": "Bagian wajah mana yang paling sering bermasalah?",
+    "answers": [
+      {"text": "Hidung", "points": 40},
+      {"text": "Pipi", "points": 30},
+      {"text": "Dahi", "points": 20},
+      {"text": "Dagu", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di kantong baju?",
+    "answers": [
+      {"text": "Pulpen", "points": 40},
+      {"text": "Uang koin", "points": 30},
+      {"text": "Kertas", "points": 20},
+      {"text": "Korek", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang saat libur panjang?",
+    "answers": [
+      {"text": "Mudik", "points": 45},
+      {"text": "Liburan ke luar kota", "points": 35},
+      {"text": "Di rumah saja", "points": 20}
+    ]
+  },
+  {
+    "question": "Siapa yang paling galak di rumah?",
+    "answers": [
+      {"text": "Ibu", "points": 60},
+      {"text": "Ayah", "points": 20},
+      {"text": "Kakak", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang mengeluarkan suara berisik?",
+    "answers": [
+      {"text": "Knalpot motor", "points": 40},
+      {"text": "Alarm", "points": 30},
+      {"text": "Blender", "points": 20},
+      {"text": "Vakum cleaner", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang mandi lama?",
+    "answers": [
+      {"text": "Sambil nyanyi", "points": 40},
+      {"text": "Bengong", "points": 30},
+      {"text": "Keramas", "points": 20},
+      {"text": "Gosok daki", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dicari di supermarket saat diskon?",
+    "answers": [
+      {"text": "Minyak goreng", "points": 40},
+      {"text": "Susu", "points": 30},
+      {"text": "Deterjen", "points": 20},
+      {"text": "Mi instan", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering jatuh di kolong kasur?",
+    "answers": [
+      {"text": "Koin", "points": 40},
+      {"text": "Tutup pulpen", "points": 30},
+      {"text": "Kaus kaki", "points": 20},
+      {"text": "Mainan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan saat kencan pertama?",
+    "answers": [
+      {"text": "Makan", "points": 45},
+      {"text": "Nonton", "points": 35},
+      {"text": "Ngobrol", "points": 20}
+    ]
+  },
+  {
+    "question": "Barang apa yang dipinjam saat pesta?",
+    "answers": [
+      {"text": "Sepatu", "points": 40},
+      {"text": "Baju/Dress", "points": 35},
+      {"text": "Tas", "points": 25}
+    ]
+  },
+  {
+    "question": "Apa yang membuat mata merah?",
+    "answers": [
+      {"text": "Ngantuk", "points": 40},
+      {"text": "Debu", "points": 30},
+      {"text": "Menangis", "points": 20},
+      {"text": "Iritasi", "points": 10}
+    ]
+  },
+  {
+    "question": "Kegiatan rutin sebelum berangkat kerja?",
+    "answers": [
+      {"text": "Mandi", "points": 40},
+      {"text": "Sarapan", "points": 30},
+      {"text": "Manasin motor", "points": 20},
+      {"text": "Cek tas", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang janjian?",
+    "answers": [
+      {"text": "Mall", "points": 40},
+      {"text": "Cafe", "points": 30},
+      {"text": "Stasiun", "points": 20},
+      {"text": "Alun-alun", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang dibeli di apotek?",
+    "answers": [
+      {"text": "Obat", "points": 50},
+      {"text": "Masker", "points": 30},
+      {"text": "Vitamin", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan saat sedang bosan di kantor?",
+    "answers": [
+      {"text": "Scroll sosmed", "points": 50},
+      {"text": "Cari cemilan", "points": 30},
+      {"text": "Gosip", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di depan rumah?",
+    "answers": [
+      {"text": "Sandal", "points": 40},
+      {"text": "Keset", "points": 30},
+      {"text": "Tanaman", "points": 20},
+      {"text": "Pagar", "points": 10}
+    ]
+  },
+  {
+    "question": "Kenapa orang suka bohong?",
+    "answers": [
+      {"text": "Takut dimarahi", "points": 40},
+      {"text": "Cari aman", "points": 30},
+      {"text": "Gengsi", "points": 20},
+      {"text": "Sengaja", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang menyimpan barang rahasia?",
+    "answers": [
+      {"text": "Bawah bantal", "points": 40},
+      {"text": "Lemari besi", "points": 30},
+      {"text": "Laci", "points": 20},
+      {"text": "Bawah kasur", "points": 10}
+    ]
+  },
+  {
+    "question": "Minuman apa yang ada di kafe?",
+    "answers": [
+      {"text": "Coffee Latte", "points": 40},
+      {"text": "Matcha", "points": 30},
+      {"text": "Mocktail", "points": 20},
+      {"text": "Mineral Water", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika lapar di tengah malam?",
+    "answers": [
+      {"text": "Masak mi instan", "points": 50},
+      {"text": "Pesan online", "points": 30},
+      {"text": "Cari sisa makanan", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang diletakkan di dinding?",
+    "answers": [
+      {"text": "Jam dinding", "points": 45},
+      {"text": "Foto", "points": 35},
+      {"text": "Lukisan", "points": 20}
+    ]
+  },
+  {
+    "question": "Alasan orang putus cinta?",
+    "answers": [
+      {"text": "Selingkuh", "points": 45},
+      {"text": "Beda prinsip", "points": 35},
+      {"text": "Bosan", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan jika kehujanan?",
+    "answers": [
+      {"text": "Menepi", "points": 45},
+      {"text": "Lanjut jalan", "points": 35},
+      {"text": "Buka jas hujan", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di kamar mandi?",
+    "answers": [
+      {"text": "Gayung", "points": 40},
+      {"text": "Ember", "points": 30},
+      {"text": "Cermin", "points": 20},
+      {"text": "Gantungan baju", "points": 10}
+    ]
+  },
+  {
+    "question": "Tempat apa yang hawanya dingin?",
+    "answers": [
+      {"text": "Puncak", "points": 40},
+      {"text": "Bioskop", "points": 30},
+      {"text": "Mall", "points": 20},
+      {"text": "Kantor", "points": 10}
+    ]
+  },
+  {
+    "question": "Siapa yang paling suka nanya 'kapan nikah'?",
+    "answers": [
+      {"text": "Tante", "points": 50},
+      {"text": "Tetangga", "points": 30},
+      {"text": "Orang tua", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering rusak?",
+    "answers": [
+      {"text": "Casan HP", "points": 45},
+      {"text": "Kipas angin", "points": 35},
+      {"text": "Remote", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang membuat orang begadang?",
+    "answers": [
+      {"text": "Nonton bola", "points": 40},
+      {"text": "Main game", "points": 30},
+      {"text": "Insomnia", "points": 20},
+      {"text": "Nugas", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana orang biasa memarkir kendaraan?",
+    "answers": [
+      {"text": "Garasi", "points": 40},
+      {"text": "Tempat parkir", "points": 30},
+      {"text": "Pinggir jalan", "points": 20},
+      {"text": "Mall", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan di bengkel?",
+    "answers": [
+      {"text": "Ganti oli", "points": 45},
+      {"text": "Servis mesin", "points": 35},
+      {"text": "Ganti ban", "points": 20}
+    ]
+  },
+  {
+    "question": "Barang apa yang dibawa ke kantor?",
+    "answers": [
+      {"text": "ID Card", "points": 40},
+      {"text": "Laptop", "points": 30},
+      {"text": "Botol minum", "points": 20},
+      {"text": "Dompet", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang sering dicari di YouTube?",
+    "answers": [
+      {"text": "Tutorial", "points": 45},
+      {"text": "Lagu", "points": 35},
+      {"text": "Game", "points": 20}
+    ]
+  },
+  {
+    "question": "Kenapa orang suka telat?",
+    "answers": [
+      {"text": "Macet", "points": 50},
+      {"text": "Sengaja", "points": 30},
+      {"text": "Jauh rumahnya", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di sekolah?",
+    "answers": [
+      {"text": "Papan tulis", "points": 40},
+      {"text": "Bangku", "points": 30},
+      {"text": "Meja", "points": 20},
+      {"text": "Buku", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan saat senang sekali?",
+    "answers": [
+      {"text": "Lompat-lompat", "points": 45},
+      {"text": "Tersenyum lebar", "points": 35},
+      {"text": "Sujud syukur", "points": 20}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang mencuci baju?",
+    "answers": [
+      {"text": "Laundry", "points": 50},
+      {"text": "Rumah sendiri", "points": 40},
+      {"text": "Sungai", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika bertemu teman lama?",
+    "answers": [
+      {"text": "Salaman", "points": 45},
+      {"text": "Ngobrol", "points": 35},
+      {"text": "Minta nomor WA", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering kotor di rumah?",
+    "answers": [
+      {"text": "Keset", "points": 40},
+      {"text": "Lantai", "points": 30},
+      {"text": "Kaca", "points": 20},
+      {"text": "Bantal", "points": 10}
+    ]
+  },
+  {
+    "question": "Kenapa orang suka belanja?",
+    "answers": [
+      {"text": "Hobi", "points": 45},
+      {"text": "Stres release", "points": 35},
+      {"text": "Butuh", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang diletakkan di bawah meja?",
+    "answers": [
+      {"text": "Sandal", "points": 45},
+      {"text": "Tong sampah", "points": 35},
+      {"text": "Kabel", "points": 20}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang jualan pulsa?",
+    "answers": [
+      {"text": "Konter", "points": 60},
+      {"text": "Minimarket", "points": 30},
+      {"text": "Online", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan saat mengantuk di kelas?",
+    "answers": [
+      {"text": "Coret-coret", "points": 45},
+      {"text": "Izin cuci muka", "points": 35},
+      {"text": "Tidur di meja", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam kotak P3K?",
+    "answers": [
+      {"text": "Betadine", "points": 40},
+      {"text": "Kapas", "points": 30},
+      {"text": "Plester", "points": 20},
+      {"text": "Minyak kayu putih", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika haus?",
+    "answers": [
+      {"text": "Minum air putih", "points": 50},
+      {"text": "Cari es teh", "points": 30},
+      {"text": "Beli soda", "points": 20}
+    ]
+  },
+  {
+    "question": "Siapa yang paling lama berdandan?",
+    "answers": [
+      {"text": "Istri", "points": 60},
+      {"text": "Pacar", "points": 30},
+      {"text": "Kakak perempuan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan saat sedang sakit hati?",
+    "answers": [
+      {"text": "Dengar lagu galau", "points": 45},
+      {"text": "Menangis", "points": 35},
+      {"text": "Makan banyak", "points": 20}
+    ]
+  },
+  {
+    "question": "Dimana orang biasa menyimpan sepatu?",
+    "answers": [
+      {"text": "Rak sepatu", "points": 70},
+      {"text": "Bawah meja", "points": 20},
+      {"text": "Dalam kardus", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang tidak membalas chat?",
+    "answers": [
+      {"text": "Lupa", "points": 45},
+      {"text": "Lagi sibuk", "points": 35},
+      {"text": "Gak ada pulsa", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam masjid?",
+    "answers": [
+      {"text": "Sajadah", "points": 40},
+      {"text": "Al-Quran", "points": 30},
+      {"text": "Mukena", "points": 20},
+      {"text": "Jam waktu sholat", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang membuat anak kecil menangis?",
+    "answers": [
+      {"text": "Jatuh", "points": 45},
+      {"text": "Lapar", "points": 35},
+      {"text": "Dimarahi", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering kempis?",
+    "answers": [
+      {"text": "Ban motor", "points": 50},
+      {"text": "Bola", "points": 30},
+      {"text": "Balon", "points": 20}
+    ]
+  },
+  {
+    "question": "Kegiatan di akhir pekan?",
+    "answers": [
+      {"text": "Liburan", "points": 45},
+      {"text": "Tidur seharian", "points": 35},
+      {"text": "Bersih-bersih rumah", "points": 20}
+    ]
+  },
+  {
+    "question": "Barang apa yang tidak boleh tertinggal saat mudik?",
+    "answers": [
+      {"text": "Uang", "points": 45},
+      {"text": "HP", "points": 35},
+      {"text": "Oleh-oleh", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika kaget?",
+    "answers": [
+      {"text": "Terperanjat", "points": 50},
+      {"text": "Berteriak", "points": 30},
+      {"text": "Latah", "points": 20}
+    ]
+  },
+  {
+    "question": "Tempat apa yang penuh kenangan?",
+    "answers": [
+      {"text": "Sekolah", "points": 50},
+      {"text": "Tempat jadian", "points": 30},
+      {"text": "Kamar", "points": 20}
+    ]
+  },
+{
+    "question": "Apa yang sering dipesan di restoran cepat saji?",
+    "answers": [
+      {"text": "Ayam Goreng", "points": 45},
+      {"text": "Burger", "points": 25},
+      {"text": "Kentang Goreng", "points": 15},
+      {"text": "Cola", "points": 10},
+      {"text": "Es Krim", "points": 5}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di saku pria?",
+    "answers": [
+      {"text": "Uang Kertas", "points": 40},
+      {"text": "Kunci Motor", "points": 25},
+      {"text": "Struk Belanja", "points": 15},
+      {"text": "Korek Api", "points": 10},
+      {"text": "Permen", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan saat terjebak macet?",
+    "answers": [
+      {"text": "Main HP", "points": 40},
+      {"text": "Dengar Musik", "points": 30},
+      {"text": "Ngomel", "points": 20},
+      {"text": "Tidur", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana orang biasa menaruh kacamata selain di mata?",
+    "answers": [
+      {"text": "Atas Kepala", "points": 45},
+      {"text": "Meja", "points": 25},
+      {"text": "Dalam Tas", "points": 20},
+      {"text": "Gantungan Baju", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di laci meja kantor?",
+    "answers": [
+      {"text": "Pulpen", "points": 35},
+      {"text": "Buku Catatan", "points": 25},
+      {"text": "Klip Kertas", "points": 20},
+      {"text": "Cemilan", "points": 15},
+      {"text": "Kabel Charger", "points": 5}
+    ]
+  },
+  {
+    "question": "Alasan orang berhenti berlangganan sesuatu?",
+    "answers": [
+      {"text": "Terlalu Mahal", "points": 45},
+      {"text": "Layanan Buruk", "points": 30},
+      {"text": "Sudah Tidak Butuh", "points": 15},
+      {"text": "Pindah Alamat", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang biasanya ada di jok motor?",
+    "answers": [
+      {"text": "Jas Hujan", "points": 50},
+      {"text": "Lap Kanebo", "points": 20},
+      {"text": "Helm Cadangan", "points": 15},
+      {"text": "Toolbox", "points": 10},
+      {"text": "Jaket", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang paling dicari orang saat pergi ke pantai?",
+    "answers": [
+      {"text": "Pemandangan Sunset", "points": 40},
+      {"text": "Air Laut", "points": 25},
+      {"text": "Pasir Putih", "points": 20},
+      {"text": "Kelapa Muda", "points": 15}
+    ]
+  },
+  {
+    "question": "Kegiatan apa yang dilakukan saat sedang 'mati gaya'?",
+    "answers": [
+      {"text": "Scroll TikTok/IG", "points": 45},
+      {"text": "Makan", "points": 25},
+      {"text": "Bengong", "points": 20},
+      {"text": "Cari Teman Ngobrol", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya anak-anak kecil suka bermain?",
+    "answers": [
+      {"text": "Taman Bermain", "points": 40},
+      {"text": "Lapangan", "points": 30},
+      {"text": "Halaman Rumah", "points": 20},
+      {"text": "Mall", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang biasanya orang lakukan jika lapar di pesawat?",
+    "answers": [
+      {"text": "Minta Makan ke Pramugari", "points": 45},
+      {"text": "Makan Snack Bawaan", "points": 30},
+      {"text": "Tidur Menahan Lapar", "points": 15},
+      {"text": "Beli Makanan di Pesawat", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang elektronik yang wajib ada di rumah tangga?",
+    "answers": [
+      {"text": "Kulkas", "points": 40},
+      {"text": "Rice Cooker", "points": 30},
+      {"text": "Mesin Cuci", "points": 20},
+      {"text": "TV", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang sering orang beli di minimarket?",
+    "answers": [
+      {"text": "Minuman Dingin", "points": 40},
+      {"text": "Snack/Cemilan", "points": 25},
+      {"text": "Rokok", "points": 20},
+      {"text": "Tisu", "points": 10},
+      {"text": "Sabun", "points": 5}
+    ]
+  },
+  {
+    "question": "Tempat apa yang biasanya ramai di malam hari?",
+    "answers": [
+      {"text": "Pasar Malam", "points": 40},
+      {"text": "Cafe/Kedai Kopi", "points": 30},
+      {"text": "Alun-alun", "points": 20},
+      {"text": "Rumah Sakit", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang selalu ada di tas emak-emak?",
+    "answers": [
+      {"text": "Dompet", "points": 35},
+      {"text": "Kupon Diskon", "points": 25},
+      {"text": "Minyak Kayu Putih", "points": 20},
+      {"text": "Permen", "points": 15},
+      {"text": "Payung Lipat", "points": 5}
+    ]
+  },
+  {
+    "question": "Apa yang kamu lakukan jika dompet ketinggalan saat belanja?",
+    "answers": [
+      {"text": "Pulang Mengambil", "points": 40},
+      {"text": "Pinjam Teman", "points": 30},
+      {"text": "Pakai Qris/M-Banking", "points": 20},
+      {"text": "Batal Belanja", "points": 10}
+    ]
+  },
+  {
+    "question": "Pekerjaan apa yang mengharuskan orang pakai kacamata?",
+    "answers": [
+      {"text": "Programmer", "points": 40},
+      {"text": "Akuntan", "points": 25},
+      {"text": "Guru/Dosen", "points": 20},
+      {"text": "Pustakawan", "points": 15}
+    ]
+  },
+  {
+    "question": "Barang apa yang sering rusak karena tidak sengaja jatuh?",
+    "answers": [
+      {"text": "Layar HP", "points": 45},
+      {"text": "Kacamata", "points": 25},
+      {"text": "Piring/Gelas", "points": 20},
+      {"text": "Laptop", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang kamu lakukan jika lupa password sosmed?",
+    "answers": [
+      {"text": "Klik Lupa Password", "points": 50},
+      {"text": "Coba Lagi Terus", "points": 25},
+      {"text": "Tanya Teman", "points": 15},
+      {"text": "Bikin Akun Baru", "points": 10}
+    ]
+  },
+  {
+    "question": "Minuman apa yang paling segar diminum siang hari?",
+    "answers": [
+      {"text": "Es Teh Manis", "points": 40},
+      {"text": "Es Kelapa Muda", "points": 30},
+      {"text": "Jus Buah", "points": 20},
+      {"text": "Air Putih Dingin", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang sering tertukar dengan milik orang lain?",
+    "answers": [
+      {"text": "Sandal di Masjid", "points": 45},
+      {"text": "Payung", "points": 25},
+      {"text": "Korek Api", "points": 20},
+      {"text": "Helm", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan utama orang mau pindah rumah?",
+    "answers": [
+      {"text": "Dekat Tempat Kerja", "points": 40},
+      {"text": "Lingkungan Berisik", "points": 30},
+      {"text": "Ingin Suasana Baru", "points": 20},
+      {"text": "Sering Banjir", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang biasanya orang lakukan saat merasa stres?",
+    "answers": [
+      {"text": "Makan Banyak", "points": 35},
+      {"text": "Tidur", "points": 30},
+      {"text": "Jalan-jalan/Healing", "points": 20},
+      {"text": "Curhat", "points": 15}
+    ]
+  },
+  {
+    "question": "Siapa orang yang paling sering diajak curhat?",
+    "answers": [
+      {"text": "Sahabat", "points": 45},
+      {"text": "Ibu", "points": 25},
+      {"text": "Pasangan", "points": 20},
+      {"text": "Kakak/Adik", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang menaruh payung yang basah?",
+    "answers": [
+      {"text": "Depan Pintu", "points": 45},
+      {"text": "Teras Rumah", "points": 25},
+      {"text": "Kamar Mandi", "points": 20},
+      {"text": "Gantungan Khusus", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang wajib ada di dalam koper saat traveling?",
+    "answers": [
+      {"text": "Baju Ganti", "points": 40},
+      {"text": "Peralatan Mandi", "points": 30},
+      {"text": "Obat-obatan", "points": 20},
+      {"text": "Charger HP", "points": 10}
+    ]
+  },
+  {
+    "question": "Tempat apa yang suasananya harus selalu sepi?",
+    "answers": [
+      {"text": "Perpustakaan", "points": 40},
+      {"text": "Rumah Sakit", "points": 30},
+      {"text": "Masjid/Gereja", "points": 20},
+      {"text": "Kuburan", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang biasanya ditaruh di rak buku selain buku?",
+    "answers": [
+      {"text": "Piala/Penghargaan", "points": 40},
+      {"text": "Bingkai Foto", "points": 30},
+      {"text": "Pajangan/Action Figure", "points": 20},
+      {"text": "Vas Bunga", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa kegiatan favorit orang di hari Minggu pagi?",
+    "answers": [
+      {"text": "Olahraga/Jogging", "points": 40},
+      {"text": "Tidur Lagi", "points": 25},
+      {"text": "Masak Sarapan", "points": 20},
+      {"text": "Car Free Day", "points": 15}
+    ]
+  },
+  {
+    "question": "Kenapa banyak orang suka minum kopi?",
+    "answers": [
+      {"text": "Biar Tidak Mengantuk", "points": 45},
+      {"text": "Suka Rasanya", "points": 25},
+      {"text": "Gaya Hidup", "points": 20},
+      {"text": "Teman Ngobrol", "points": 10}
+    ]
+  },
+  {
+    "question": "Pekerjaan apa yang dianggap punya risiko tinggi?",
+    "answers": [
+      {"text": "Tentara/Polisi", "points": 40},
+      {"text": "Pemadam Kebakaran", "points": 30},
+      {"text": "Kuli Bangunan", "points": 20},
+      {"text": "Pilot", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang dibawa saat nonton bioskop?",
+    "answers": [
+      {"text": "Tiket Nonton", "points": 40},
+      {"text": "Popcorn", "points": 30},
+      {"text": "Minuman", "points": 20},
+      {"text": "Jaket", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang paling bikin anak sekolah senang?",
+    "answers": [
+      {"text": "Libur Sekolah", "points": 45},
+      {"text": "Guru Tidak Masuk", "points": 25},
+      {"text": "Waktu Jajan", "points": 20},
+      {"text": "Pulang Cepat", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang sambil menunggu pesanan makanan?",
+    "answers": [
+      {"text": "Main HP", "points": 50},
+      {"text": "Ngobrol", "points": 30},
+      {"text": "Minum Dulu", "points": 15},
+      {"text": "Melihat Dapur", "points": 5}
+    ]
+  },
+  {
+    "question": "Alasan orang memakai jam tangan?",
+    "answers": [
+      {"text": "Melihat Waktu", "points": 45},
+      {"text": "Aksesoris/Fashion", "points": 30},
+      {"text": "Sudah Kebiasaan", "points": 15},
+      {"text": "Terlihat Profesional", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam kotak pensil?",
+    "answers": [
+      {"text": "Pulpen/Pensil", "points": 40},
+      {"text": "Penghapus", "points": 30},
+      {"text": "Penggaris", "points": 20},
+      {"text": "Rautan", "points": 10}
+    ]
+  },
+  {
+    "question": "Tempat apa yang biasanya paling sering macet?",
+    "answers": [
+      {"text": "Pasar Tradisional", "points": 40},
+      {"text": "Lampu Merah", "points": 30},
+      {"text": "Depan Sekolah", "points": 20},
+      {"text": "Pusat Perkantoran", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang biasanya dibawa saat pergi ke gym?",
+    "answers": [
+      {"text": "Botol Minum", "points": 40},
+      {"text": "Baju Ganti", "points": 30},
+      {"text": "Handuk Kecil", "points": 20},
+      {"text": "Sepatu Olahraga", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang menyukai mie instan?",
+    "answers": [
+      {"text": "Praktis Cepat", "points": 40},
+      {"text": "Rasanya Enak", "points": 30},
+      {"text": "Harganya Murah", "points": 20},
+      {"text": "Mengenyangkan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang saat hujan deras di sore hari?",
+    "answers": [
+      {"text": "Tidur", "points": 45},
+      {"text": "Minum Kopi/Teh", "points": 25},
+      {"text": "Makan Mie Kuah", "points": 20},
+      {"text": "Melihat Jendela", "points": 10}
+    ]
+  },
+  {
+    "question": "Siapa yang biasanya paling berisik di dalam rumah?",
+    "answers": [
+      {"text": "Anak Kecil", "points": 45},
+      {"text": "Suara TV/Radio", "points": 25},
+      {"text": "Tetangga Sebelah", "points": 20},
+      {"text": "Adik", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang diletakkan di bagasi mobil?",
+    "answers": [
+      {"text": "Ban Serep", "points": 40},
+      {"text": "Dongkrak", "points": 30},
+      {"text": "Belanjaan", "points": 20},
+      {"text": "Tas Pakaian", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dibawa saat interview kerja?",
+    "answers": [
+      {"text": "CV & Portofolio", "points": 45},
+      {"text": "Ijazah Asli", "points": 25},
+      {"text": "Pulpen Sendiri", "points": 20},
+      {"text": "Mental/Keberanian", "points": 10}
+    ]
+  },
+  {
+    "question": "Kenapa orang suka menonton drama Korea?",
+    "answers": [
+      {"text": "Pemainnya Ganteng/Cantik", "points": 40},
+      {"text": "Ceritanya Seru", "points": 30},
+      {"text": "Bikin Baper", "points": 20},
+      {"text": "Sinematografi Bagus", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di rak TV?",
+    "answers": [
+      {"text": "Remote", "points": 40},
+      {"text": "Speaker", "points": 30},
+      {"text": "Foto Keluarga", "points": 20},
+      {"text": "Set Top Box", "points": 10}
+    ]
+  },
+  {
+    "question": "Kado apa yang cocok untuk pernikahan?",
+    "answers": [
+      {"text": "Uang Tunai", "points": 45},
+      {"text": "Peralatan Dapur", "points": 25},
+      {"text": "Sprei/Bedcover", "points": 20},
+      {"text": "Elektronik Kecil", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika melihat kecoa terbang?",
+    "answers": [
+      {"text": "Lari Ketakutan", "points": 50},
+      {"text": "Teriak Kencang", "points": 30},
+      {"text": "Pukul Pakai Sandal", "points": 15},
+      {"text": "Diam Mematung", "points": 5}
+    ]
+  },
+  {
+    "question": "Alasan orang tidak mau mengangkat telepon?",
+    "answers": [
+      {"text": "Nomor Tidak Dikenal", "points": 40},
+      {"text": "Lagi Malas Ngobrol", "points": 30},
+      {"text": "Lagi Sibuk", "points": 20},
+      {"text": "Takut Ditagih Hutang", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam kotak kado?",
+    "answers": [
+      {"text": "Pakaian", "points": 40},
+      {"text": "Jam Tangan", "points": 25},
+      {"text": "Sepatu", "points": 20},
+      {"text": "Dompet", "points": 15}
+    ]
+  },
+  {
+    "question": "Siapa yang paling galak saat di sekolah?",
+    "answers": [
+      {"text": "Guru BK", "points": 45},
+      {"text": "Kepala Sekolah", "points": 25},
+      {"text": "Satpam", "points": 20},
+      {"text": "Ketua Kelas", "points": 10}
+    ]
+  },
+  {
+    "question": "Kegiatan yang dilakukan di car free day?",
+    "answers": [
+      {"text": "Lari/Jogging", "points": 40},
+      {"text": "Bersepeda", "points": 30},
+      {"text": "Kulineran", "points": 20},
+      {"text": "Foto-foto", "points": 10}
+    ]
+  },
+  {
+    "question": "Barang apa yang tidak boleh tertinggal saat mudik?",
+    "answers": [
+      {"text": "Uang/Dompet", "points": 40},
+      {"text": "HP & Charger", "points": 30},
+      {"text": "Oleh-oleh", "points": 20},
+      {"text": "Tiket Perjalanan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang jika merasa kepanasan?",
+    "answers": [
+      {"text": "Nyalakan AC/Kipas", "points": 45},
+      {"text": "Minum Es", "points": 30},
+      {"text": "Mandi", "points": 15},
+      {"text": "Cari Tempat Teduh", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka memelihara kucing?",
+    "answers": [
+      {"text": "Lucu/Gemoy", "points": 45},
+      {"text": "Bisa Teman Main", "points": 25},
+      {"text": "Nenangin Hati", "points": 20},
+      {"text": "Mudah Dirawat", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda yang sering diletakkan di atas kulkas?",
+    "answers": [
+      {"text": "Tisu", "points": 35},
+      {"text": "Obat-obatan", "points": 25},
+      {"text": "Kunci", "points": 20},
+      {"text": "Toples Cemilan", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang orang lakukan jika lupa membawa payung saat hujan?",
+    "answers": [
+      {"text": "Berteduh", "points": 45},
+      {"text": "Lari Hujan-hujanan", "points": 25},
+      {"text": "Beli Payung Baru", "points": 20},
+      {"text": "Menelepon Minta Jemput", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang memilih kerja remote/WFH?",
+    "answers": [
+      {"text": "Tidak Kena Macet", "points": 45},
+      {"text": "Waktu Lebih Fleksibel", "points": 30},
+      {"text": "Bisa Pakai Baju Santai", "points": 15},
+      {"text": "Lebih Dekat Keluarga", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang jualan nasi uduk?",
+    "answers": [
+      {"text": "Pinggir Jalan", "points": 50},
+      {"text": "Pasar", "points": 25},
+      {"text": "Depan Gang", "points": 15},
+      {"text": "Kantin", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam kotak P3K?",
+    "answers": [
+      {"text": "Obat Merah", "points": 35},
+      {"text": "Kapas", "points": 25},
+      {"text": "Plester", "points": 20},
+      {"text": "Minyak Kayu Putih", "points": 20}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika lapar tengah malam?",
+    "answers": [
+      {"text": "Masak Mie Instan", "points": 45},
+      {"text": "Cari Martabak/Sate", "points": 30},
+      {"text": "Cari Sisa Makanan", "points": 15},
+      {"text": "Pesan Online", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka belanja di pasar tradisional?",
+    "answers": [
+      {"text": "Bisa Tawar Menawar", "points": 45},
+      {"text": "Harganya Lebih Murah", "points": 30},
+      {"text": "Barang Lebih Segar", "points": 15},
+      {"text": "Dekat Rumah", "points": 10}
+    ]
+  },
+  {
+    "question": "Kegiatan yang dilakukan saat mati lampu?",
+    "answers": [
+      {"text": "Nyalakan Lilin/Senter", "points": 45},
+      {"text": "Main HP Sampai Habis", "points": 25},
+      {"text": "Tidur", "points": 20},
+      {"text": "Keluar Rumah", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dicari di supermarket saat tanggal tua?",
+    "answers": [
+      {"text": "Mie Instan", "points": 45},
+      {"text": "Promo Buy 1 Get 1", "points": 30},
+      {"text": "Barang Murah", "points": 15},
+      {"text": "Susu/Deterjen", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ditaruh di bawah kasur?",
+    "answers": [
+      {"text": "Uang Rahasia", "points": 40},
+      {"text": "Buku Harian", "points": 25},
+      {"text": "Sandal", "points": 20},
+      {"text": "Barang Bekas", "points": 15}
+    ]
+  },
+  {
+    "question": "Alasan orang suka k-pop?",
+    "answers": [
+      {"text": "Lagunya Enak", "points": 40},
+      {"text": "Dance-nya Keren", "points": 30},
+      {"text": "Membernya Cakep", "points": 20},
+      {"text": "Vibe-nya Seru", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika salah masuk toilet?",
+    "answers": [
+      {"text": "Langsung Keluar", "points": 50},
+      {"text": "Minta Maaf", "points": 30},
+      {"text": "Pura-pura Tidak Tahu", "points": 15},
+      {"text": "Lari", "points": 5}
+    ]
+  },
+  {
+    "question": "Barang yang dipinjam saat mau kondangan?",
+    "answers": [
+      {"text": "Batik/Jas", "points": 40},
+      {"text": "Kebaya", "points": 30},
+      {"text": "Tas Pesta", "points": 20},
+      {"text": "Sepatu", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika melihat mantan jalan sama orang baru?",
+    "answers": [
+      {"text": "Pura-pura Tidak Lihat", "points": 45},
+      {"text": "Cari Jalan Lain", "points": 25},
+      {"text": "Sapa Dengan Ramah", "points": 20},
+      {"text": "Ngegalau", "points": 10}
+    ]
+  },
+  {
+    "question": "Kegiatan rutin di kantor?",
+    "answers": [
+      {"text": "Meeting", "points": 40},
+      {"text": "Ngetik Laporan", "points": 30},
+      {"text": "Absen", "points": 20},
+      {"text": "Nunggu Jam Pulang", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di pos ronda?",
+    "answers": [
+      {"text": "Kentongan", "points": 40},
+      {"text": "Catur", "points": 25},
+      {"text": "Gelas Kopi", "points": 20},
+      {"text": "Asbak", "points": 15}
+    ]
+  },
+  {
+    "question": "Apa yang kamu lakukan jika nemu dompet di jalan?",
+    "answers": [
+      {"text": "Lapor Polisi", "points": 40},
+      {"text": "Hubungi Pemiliknya", "points": 35},
+      {"text": "Titipkan Ke Satpam", "points": 15},
+      {"text": "Bawa Pulang (Jangan!)", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka sate ayam?",
+    "answers": [
+      {"text": "Bumbunya Enak", "points": 45},
+      {"text": "Ayamnya Empuk", "points": 30},
+      {"text": "Mudah Dicari", "points": 15},
+      {"text": "Bisa Pakai Lontong", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ditaruh di spion motor?",
+    "answers": [
+      {"text": "Helm", "points": 50},
+      {"text": "Kresek Belanjaan", "points": 25},
+      {"text": "Karet Gelang", "points": 15},
+      {"text": "Gantungan Lucu", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan saat sedang kedinginan di kamar?",
+    "answers": [
+      {"text": "Pakai Selimut", "points": 50},
+      {"text": "Matikan AC/Kipas", "points": 30},
+      {"text": "Pakai Jaket/Kaus Kaki", "points": 15},
+      {"text": "Peluk Bantal", "points": 5}
+    ]
+  },
+  {
+    "question": "Alasan orang suka makan pedas?",
+    "answers": [
+      {"text": "Bikin Nafsu Makan", "points": 45},
+      {"text": "Sudah Kebiasaan", "points": 30},
+      {"text": "Biar Melek", "points": 15},
+      {"text": "Rasanya Kurang Kalau Gak Pedas", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang menyimpan kunci cadangan?",
+    "answers": [
+      {"text": "Dalam Pot Bunga", "points": 40},
+      {"text": "Di Bawah Keset", "points": 30},
+      {"text": "Titip Tetangga", "points": 20},
+      {"text": "Dalam Tas Kerja", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di dalam kotak pensil anak sekolah?",
+    "answers": [
+      {"text": "Pulpen & Pensil", "points": 40},
+      {"text": "Penghapus", "points": 30},
+      {"text": "Penggaris", "points": 20},
+      {"text": "Rautan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika lupa membawa dompet saat di cafe?",
+    "answers": [
+      {"text": "Minta Maaf Ke Kasir", "points": 40},
+      {"text": "Telepon Teman Minta Tolong", "points": 30},
+      {"text": "Transfer Bank/M-Banking", "points": 20},
+      {"text": "Jaminan KTP", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang sering ganti HP?",
+    "answers": [
+      {"text": "HP Lama Rusak", "points": 45},
+      {"text": "Ingin Model Baru", "points": 30},
+      {"text": "Memori Penuh", "points": 15},
+      {"text": "Hanya Gaya", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana biasanya orang jualan bakso?",
+    "answers": [
+      {"text": "Gerobak Keliling", "points": 40},
+      {"text": "Warung Makan", "points": 30},
+      {"text": "Pusat Perbelanjaan", "points": 20},
+      {"text": "Dekat Sekolah", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang jika kehabisan kuota internet?",
+    "answers": [
+      {"text": "Cari Wifi Gratis", "points": 45},
+      {"text": "Beli Kuota Lagi", "points": 30},
+      {"text": "Minta Tethering Teman", "points": 15},
+      {"text": "Main Game Offline", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka menonton film horor?",
+    "answers": [
+      {"text": "Suka Adrenalin", "points": 40},
+      {"text": "Penasaran Dengan Hantunya", "points": 30},
+      {"text": "Ingin Teriak", "points": 20},
+      {"text": "Menantang Nyali", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika melihat orang pingsan?",
+    "answers": [
+      {"text": "Beri Ruang Udara", "points": 40},
+      {"text": "Kasih Minyak Kayu Putih", "points": 30},
+      {"text": "Panggil Ambulans", "points": 20},
+      {"text": "Lapor Security", "points": 10}
+    ]
+  },
+  {
+    "question": "Dimana orang menyimpan surat-surat penting?",
+    "answers": [
+      {"text": "Map Khusus", "points": 45},
+      {"text": "Lemari Besi", "points": 25},
+      {"text": "Laci Meja", "points": 20},
+      {"text": "Dalam Tas", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dicari di minimarket saat tengah malam?",
+    "answers": [
+      {"text": "Minuman Dingin", "points": 40},
+      {"text": "Snack", "points": 30},
+      {"text": "Obat Nyamuk", "points": 20},
+      {"text": "Rokok", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka olahraga?",
+    "answers": [
+      {"text": "Ingin Sehat", "points": 50},
+      {"text": "Hobi", "points": 20},
+      {"text": "Ingin Langsing", "points": 20},
+      {"text": "Ikut-ikutan Teman", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang diletakkan di atas meja tamu selain suguhan?",
+    "answers": [
+      {"text": "Tisu", "points": 45},
+      {"text": "Taplak Meja", "points": 25},
+      {"text": "Asbak", "points": 20},
+      {"text": "Vas Bunga", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan orang jika telat bangun?",
+    "answers": [
+      {"text": "Mandi Cepat", "points": 40},
+      {"text": "Tidak Sarapan", "points": 30},
+      {"text": "Ngebut Di Jalan", "points": 20},
+      {"text": "Izin Terlambat", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka makan di warteg?",
+    "answers": [
+      {"text": "Harganya Murah", "points": 45},
+      {"text": "Banyak Pilihan Lauk", "points": 30},
+      {"text": "Rasanya Masakan Rumah", "points": 15},
+      {"text": "Porsinya Banyak", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang selalu ada di laci dashboard mobil?",
+    "answers": [
+      {"text": "Buku Manual", "points": 40},
+      {"text": "Kabel Charger", "points": 25},
+      {"text": "Plester/Obat", "points": 20},
+      {"text": "Kacamata Hitam", "points": 15}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika kunci rumah hilang?",
+    "answers": [
+      {"text": "Hubungi Tukang Kunci", "points": 45},
+      {"text": "Coba Kunci Cadangan", "points": 35},
+      {"text": "Dobrak Pintu (Darurat)", "points": 10},
+      {"text": "Menangis", "points": 10}
+    ]
+  },
+  {
+    "question": "Alasan orang suka nongkrong di cafe?",
+    "answers": [
+      {"text": "Ngobrol Sama Teman", "points": 40},
+      {"text": "Nugas/Kerja", "points": 30},
+      {"text": "Cari Foto Estetik", "points": 20},
+      {"text": "Menghilangkan Bosan", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda yang sering lupa dibawa saat ke kantor?",
+    "answers": [
+      {"text": "ID Card", "points": 45},
+      {"text": "Charger Laptop", "points": 25},
+      {"text": "Dompet", "points": 20},
+      {"text": "Headset", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika kehujanan saat sedang motoran?",
+    "answers": [
+      {"text": "Pakai Jas Hujan", "points": 45},
+      {"text": "Berteduh", "points": 35},
+      {"text": "Tetap Terjang", "points": 20}
+    ]
+  },
+  {
+    "question": "Alasan orang suka martabak manis?",
+    "answers": [
+      {"text": "Rasanya Manis Enak", "points": 45},
+      {"text": "Banyak Topping", "points": 30},
+      {"text": "Kenyang Buat Sharing", "points": 15},
+      {"text": "Teman Ngobrol Malam", "points": 10}
+    ]
+  },
+  {
+    "question": "Benda apa yang diletakkan di samping komputer?",
+    "answers": [
+      {"text": "Gelas Minum", "points": 40},
+      {"text": "Mousepad", "points": 30},
+      {"text": "Speaker", "points": 20},
+      {"text": "Buku Catatan", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika salah masuk kelas?",
+    "answers": [
+      {"text": "Langsung Minta Maaf", "points": 45},
+      {"text": "Langsung Keluar", "points": 35},
+      {"text": "Pura-pura Jadi Murid", "points": 20}
+    ]
+  },
+  {
+    "question": "Alasan orang suka memotret makanan?",
+    "answers": [
+      {"text": "Buat Update Sosmed", "points": 50},
+      {"text": "Dokumentasi", "points": 30},
+      {"text": "Kelihatan Estetik", "points": 20}
+    ]
+  },
+  {
+    "question": "Benda apa yang ada di rak sepatu?",
+    "answers": [
+      {"text": "Sepatu Kerja", "points": 40},
+      {"text": "Sandal Rumah", "points": 30},
+      {"text": "Sepatu Olahraga", "points": 20},
+      {"text": "Kaos Kaki", "points": 10}
+    ]
+  },
+  {
+    "question": "Apa yang dilakukan jika haus saat di tengah malam?",
+    "answers": [
+      {"text": "Langsung Ke Dapur", "points": 50},
+      {"text": "Minum Stok Di Kamar", "points": 30},
+      {"text": "Tidur Lagi Saja", "points": 20}
+    ]
+  }
+]

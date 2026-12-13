@@ -1,0 +1,20 @@
+venv/
+.env
+__pycache__/
+*.tmp
+.vscode/
+tmp/
+
+# Runtime dynamic JSON state
+data/*.json
+data/**/*.json
+data/**/*.bak
+data/**/*.backup
+
+# Static game datasets (safe to commit)
+!data/family100_questions.json
+!data/help_data.json
+!data/mind_meld_words.json
+!data/sambung_cerita_premis.json
+!data/siapakah_aku_data.json
+!data/trivia_cepat_data.json

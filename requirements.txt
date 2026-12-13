@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]>=20.0
+python-dotenv
+tzdata
+google-genai>=1.0.0
+httpx
