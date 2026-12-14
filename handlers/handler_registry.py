@@ -109,7 +109,7 @@ def register_handlers(app):
     # AI Control (for AI games)
     app.add_handler(CommandHandler("ai", ai_control_command), group=0)
     app.add_handler(
-        CallbackQueryHandler(ai_control_callback, pattern="^ai_(toggle|model)_|^ignore$"),
+        CallbackQueryHandler(ai_control_callback, pattern="^ai_toggle_"),
         group=0,
     )
 
